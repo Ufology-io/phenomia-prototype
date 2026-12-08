@@ -1,0 +1,2730 @@
+{
+  "startups": [
+    {
+      "id": "bsport",
+      "name": "bsport",
+      "evidence": [
+        {
+          "field": "description",
+          "value": "Plataforma de gestión y marketing para estudios boutique de fitness y bienestar; reúne reservas, horarios, pagos, personal e informes.",
+          "kind": "reported",
+          "evidence": [
+            {
+              "sourceId": "bsport-press",
+              "quote": "With focused AI built into key workflows, bsport connects bookings, scheduling, payments, marketing, staff management and reporting in one platform."
+            }
+          ]
+        },
+        {
+          "field": "sector",
+          "value": "Software para fitness y bienestar",
+          "kind": "reported",
+          "evidence": [
+            {
+              "sourceId": "bsport-press",
+              "quote": "bsport is a boutique fitness and wellness management platform trusted by 3,500+ studios across 40+ countries."
+            }
+          ]
+        },
+        {
+          "field": "stage",
+          "value": "Series B · anunciada en 2024; no se ha comprobado una ronda posterior",
+          "kind": "reported",
+          "evidence": [
+            {
+              "sourceId": "bsport-press",
+              "quote": "2024 bsport raises a €30M Series B led by Base10 Partners and Octopus Ventures."
+            },
+            {
+              "sourceId": "octopus-bsport",
+              "quote": "Initial investment stage Series B First invested 2024"
+            }
+          ]
+        },
+        {
+          "field": "location",
+          "value": "Barcelona y París · sedes declaradas por la compañía",
+          "kind": "reported",
+          "evidence": [
+            {
+              "sourceId": "bsport-careers",
+              "quote": "Headquartered in Barcelona and Paris , with newly opened offices in Berlin and London"
+            }
+          ]
+        },
+        {
+          "field": "overview",
+          "value": "La compañía comercializa una plataforma para centralizar la operación de estudios de fitness y bienestar. Declara más de 3.500 estudios en más de 40 países y capacidades de IA en sus flujos de trabajo; son cifras y funcionalidades autorreportadas, sin fecha de medición ni validación independiente en este corpus. El anuncio de su Series B describe financiación de 30 millones de euros y planes de expansión e inversión en IA.",
+          "kind": "reported",
+          "evidence": [
+            {
+              "sourceId": "bsport-press",
+              "quote": "bsport is a boutique fitness and wellness management platform trusted by 3,500+ studios across 40+ countries."
+            },
+            {
+              "sourceId": "bsport-press",
+              "quote": "With focused AI built into key workflows, bsport connects bookings, scheduling, payments, marketing, staff management and reporting in one platform."
+            },
+            {
+              "sourceId": "bsport-series-b",
+              "quote": "Wir haben gerade eine Serie-B-Finanzierungsrunde in Höhe von 30 Millionen Euro abgeschlossen!"
+            }
+          ]
+        },
+        {
+          "field": "market",
+          "value": "El producto se dirige a estudios boutique independientes y marcas con varias ubicaciones. Integrar pagos, reservas y marketing podría favorecer la venta de módulos y la permanencia del cliente, pero este corpus no demuestra ese efecto ni permite estimar cuota, tamaño del mercado o ventaja competitiva. La expansión internacional abre preguntas sobre soporte local, adquisición y rentabilidad por país.",
+          "kind": "inference",
+          "evidence": [
+            {
+              "sourceId": "bsport-press",
+              "quote": "Trusted by founder-led studios and growing franchises across 40 countries, from independent Pilates and yoga studios to multi-location brands."
+            },
+            {
+              "sourceId": "bsport-press",
+              "quote": "With focused AI built into key workflows, bsport connects bookings, scheduling, payments, marketing, staff management and reporting in one platform."
+            },
+            {
+              "sourceId": "bsport-series-b",
+              "quote": "Dank dieser Finanzierungsrunde können wir unsere Expansion nicht nur in Europa, sondern auch in Nordamerika und im asiatisch-pazifischen Raum (APAC) vorantreiben."
+            }
+          ]
+        }
+      ],
+      "research": [
+        "Contrastar fecha de constitución, inicio comercial y financiación con registros y documentos societarios.",
+        "Solicitar métricas financieras y cohortes de retención con fecha de corte.",
+        "Entrevistar a clientes actuales y antiguos para contrastar adopción, costes de cambio y soporte.",
+        "Comparar producto, precios y distribución con alternativas del segmento boutique fitness.",
+        "Revisar los anuncios originales de IA y expansión para separar planes de resultados ejecutados."
+      ],
+      "questions": [
+        "¿Cuál es el ARR actual y qué proporción procede de suscripciones, pagos y otros servicios?",
+        "¿Cuál es la retención bruta y neta por cohorte, tamaño de estudio y país?",
+        "¿Qué coste de adquisición y plazo de recuperación tiene cada mercado?",
+        "¿Cómo se define un estudio activo y a qué fecha corresponden los 3.500+ estudios comunicados?",
+        "¿Qué resultados medibles generan las funciones de IA y cuántos clientes las utilizan?",
+        "¿Cómo se reparte el crecimiento entre nuevos clientes, expansión de cuentas y cambios de precio?"
+      ],
+      "gaps": [
+        "Año de fundación contradictorio: la sala de prensa indica 2019; la cronología de empleo sitúa el inicio en 2018. Se omite founded hasta resolver la diferencia.",
+        "La sala de prensa ubica la Series A en 2023 y empleo la ubica en 2022; no se resuelve la fecha con estas fuentes.",
+        "La sala de prensa sitúa la Series B en su cronología de 2024, pero una entrada de noticias de la misma página lleva December 2025. El artículo alemán está fechado 12 de diciembre de 2024. Se conserva como fecha del anuncio de ese artículo, no como fecha legal del cierre.",
+        "Plantilla sin fecha de medición comparable: sala de prensa comunica 250+ personas y empleo menciona un equipo global de 200 en 2026.",
+        "No hay ARR, márgenes, retención, churn, valoración, cap table, burn ni runway documentados.",
+        "Las cifras de estudios y países están autorreportadas; falta definir clientes activos y fecha de corte.",
+        "No se han verificado rondas posteriores a la Series B ni la situación financiera actual.",
+        "Las cuatro fuentes proceden de la compañía o de un inversor; no hay validación independiente en el corpus.",
+        "Lanzamiento en EE. UU., novedades de IA y oficinas carecen de día exacto verificable; no se crean señales fechadas para esos hitos.",
+        "Sin documentar: founded"
+      ],
+      "reviewStatus": "pending",
+      "description": "Plataforma de gestión y marketing para estudios boutique de fitness y bienestar; reúne reservas, horarios, pagos, personal e informes.",
+      "sector": "Software para fitness y bienestar",
+      "stage": "Series B · anunciada en 2024; no se ha comprobado una ronda posterior",
+      "location": "Barcelona y París · sedes declaradas por la compañía",
+      "founded": "No documentado",
+      "color": "#7860ff",
+      "overview": "La compañía comercializa una plataforma para centralizar la operación de estudios de fitness y bienestar. Declara más de 3.500 estudios en más de 40 países y capacidades de IA en sus flujos de trabajo; son cifras y funcionalidades autorreportadas, sin fecha de medición ni validación independiente en este corpus. El anuncio de su Series B describe financiación de 30 millones de euros y planes de expansión e inversión en IA.",
+      "market": "Interpretación: El producto se dirige a estudios boutique independientes y marcas con varias ubicaciones. Integrar pagos, reservas y marketing podría favorecer la venta de módulos y la permanencia del cliente, pero este corpus no demuestra ese efecto ni permite estimar cuota, tamaño del mercado o ventaja competitiva. La expansión internacional abre preguntas sobre soporte local, adquisición y rentabilidad por país.",
+      "founderIds": [
+        "zakaria-mansour",
+        "sofian-medbouhi",
+        "marc-capelo"
+      ],
+      "team": [
+        {
+          "id": "xiaoyun-tu",
+          "name": "Xiaoyun Tu",
+          "role": "CMO",
+          "group": "c-level",
+          "evidence": [
+            {
+              "sourceId": "bsport-press",
+              "quote": "Xiaoyun leads Marketing at bsport, bringing 12+ years of growth and go-to-market experience from fast-scaling tech companies, including one that reached a $360M exit. Xiaoyun Tu CMO"
+            }
+          ]
+        },
+        {
+          "id": "angela-pesta",
+          "name": "Angela Pesta",
+          "role": "CDO · Design",
+          "group": "c-level",
+          "evidence": [
+            {
+              "sourceId": "bsport-press",
+              "quote": "Angela leads Design at bsport after 20+ years building UX teams at companies including Amazon."
+            }
+          ]
+        },
+        {
+          "id": "arthur-conde",
+          "name": "Arthur Condé",
+          "role": "Head of Sales",
+          "group": "team",
+          "evidence": [
+            {
+              "sourceId": "bsport-press",
+              "quote": "Arthur joined bsport at an early stage as CEO assistant, working directly alongside Zakaria. Since then, he's helped build the Sales team from 1 to 65 people across 6 markets, and now heads up bsport’s sales operations."
+            }
+          ]
+        },
+        {
+          "id": "kevin-bagayoko",
+          "name": "Kevin Bagayoko",
+          "role": "VP Customer & Growth",
+          "group": "team",
+          "evidence": [
+            {
+              "sourceId": "bsport-press",
+              "quote": "Kevin leads Customer & Growth at bsport, running a team of 50+ people dedicated to supporting studios worldwide."
+            }
+          ]
+        },
+        {
+          "id": "miquel-gonzalez-prats",
+          "name": "Miquel Gonzalez Prats",
+          "role": "VP of Engineering",
+          "group": "team",
+          "evidence": [
+            {
+              "sourceId": "bsport-press",
+              "quote": "Miquel leads Engineering at bsport, with nearly twenty years in software behind him and engineering leadership at Factorial most recently."
+            }
+          ]
+        },
+        {
+          "id": "adrien-marteau",
+          "name": "Adrien Marteau",
+          "role": "Head of Data",
+          "group": "team",
+          "evidence": [
+            {
+              "sourceId": "bsport-press",
+              "quote": "With more than 10 years of experience turning data into insights and action, Adrien leads the Data team, building the foundations and capabilities to make data a central pillar of our platform, strategic decision-making, and the success of our partners."
+            }
+          ]
+        },
+        {
+          "id": "malik-soukri",
+          "name": "Malik Soukri",
+          "role": "Head of Finance",
+          "group": "team",
+          "evidence": [
+            {
+              "sourceId": "bsport-press",
+              "quote": "As Head of Finance at bsport, he combines institutional finance rigor with hands-on domain expertise from owning a Hyrox gym."
+            }
+          ]
+        },
+        {
+          "id": "claire-andrews",
+          "name": "Claire Andrews",
+          "role": "People Manager",
+          "group": "team",
+          "evidence": [
+            {
+              "sourceId": "bsport-press",
+              "quote": "Claire leads People at bsport, with a focus on building People & TA functions across Europe."
+            }
+          ]
+        }
+      ],
+      "investorAnswers": [
+        {
+          "id": "customer",
+          "answer": "Sí",
+          "note": "La compañía identifica estudios boutique de fitness y bienestar como cliente objetivo.",
+          "evidence": [
+            {
+              "sourceId": "bsport-press",
+              "quote": "bsport is a boutique fitness and wellness management platform trusted by 3,500+ studios across 40+ countries."
+            }
+          ]
+        },
+        {
+          "id": "revenue",
+          "answer": "Desconocido",
+          "note": "El corpus no contiene ingresos recurrentes verificados.",
+          "evidence": []
+        },
+        {
+          "id": "retention",
+          "answer": "Desconocido",
+          "note": "No se aportan cohortes ni tasas de retención de clientes.",
+          "evidence": []
+        },
+        {
+          "id": "runway",
+          "answer": "Desconocido",
+          "note": "No se documentan caja, burn ni runway actuales.",
+          "evidence": []
+        },
+        {
+          "id": "funding",
+          "answer": "Parcial",
+          "note": "Hay anuncios de financiación, pero su cronología presenta discrepancias y no se han contrastado documentos de cierre.",
+          "evidence": [
+            {
+              "sourceId": "bsport-press",
+              "quote": "2024 bsport raises a €30M Series B led by Base10 Partners and Octopus Ventures."
+            },
+            {
+              "sourceId": "bsport-press",
+              "quote": "December 2025 bsport secures €30million Series B to fuel global expansion"
+            }
+          ]
+        },
+        {
+          "id": "team",
+          "answer": "Parcial",
+          "note": "La sala de prensa describe funciones directivas; falta una fecha de corte y validación independiente de su vigencia.",
+          "evidence": [
+            {
+              "sourceId": "bsport-press",
+              "quote": "Zakaria Mansour CEO"
+            },
+            {
+              "sourceId": "bsport-press",
+              "quote": "He brought this experience to bsport, where he has served as co-founder and CTO since 2019."
+            },
+            {
+              "sourceId": "bsport-press",
+              "quote": "He first backed bsport as an investor before coming on board as co-founder and CPO in 2022."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inari",
+      "name": "Inari",
+      "evidence": [
+        {
+          "field": "description",
+          "value": "Software de infraestructura para seguros y reaseguros; su producto Kitsune centraliza la suscripción de riesgos y los flujos de pólizas.",
+          "kind": "reported",
+          "evidence": [
+            {
+              "sourceId": "inari-kitsune",
+              "quote": "Designed with a user and data-first mindset, it enables MGA, carrier and reinsurance teams to seamlessly navigate even the most complex contracts quickly and effortlessly."
+            },
+            {
+              "sourceId": "inari-seed",
+              "quote": "Inari provides core insurance policy administration, underwriting dashboard and bordereaux management systems for MGAs, Insurance Carriers, Lloyd’s Syndicates and Reinsurance companies worldwide."
+            }
+          ]
+        },
+        {
+          "field": "sector",
+          "value": "Insurtech · Software B2B",
+          "kind": "reported",
+          "evidence": [
+            {
+              "sourceId": "inari-catalonia",
+              "quote": "Industries: Business Services & Software , Fintech & Insurtech"
+            }
+          ]
+        },
+        {
+          "field": "stage",
+          "value": "Seed · anunciada en 2023; aportación de 2024 sin etiqueta de ronda confirmada",
+          "kind": "reported",
+          "evidence": [
+            {
+              "sourceId": "inari-seed",
+              "quote": "Barcelona, September 08 th , 2023 – inari, a core technology infrastructure provider for the global insurance and reinsurance industry, has raised $5.2 million in funding as part of their Seed round led by Caixa Capital Risc, through Criteria Venture Tech."
+            },
+            {
+              "sourceId": "inari-catalonia",
+              "quote": "0.9M € (September 2024) Capital Investors: Criteria Venture Tech, Cdti Innvierte"
+            }
+          ]
+        },
+        {
+          "field": "location",
+          "value": "Barcelona · presencia operativa en Londres",
+          "kind": "reported",
+          "evidence": [
+            {
+              "sourceId": "inari-seed",
+              "quote": "Established in 2017 in Barcelona by experienced re/insurance industry professionals"
+            },
+            {
+              "sourceId": "inari-seed",
+              "quote": "expanding the teams in both Barcelona and London"
+            }
+          ]
+        },
+        {
+          "field": "founded",
+          "value": "2017",
+          "kind": "reported",
+          "evidence": [
+            {
+              "sourceId": "inari-seed",
+              "quote": "Established in 2017 in Barcelona by experienced re/insurance industry professionals"
+            }
+          ]
+        },
+        {
+          "field": "overview",
+          "value": "Inari, vinculada al dominio inari.io y a INARI-ENSO S.L., ofrece infraestructura cloud para aseguradoras, reaseguradoras y MGAs. Kitsune cubre captura de datos, priorización de riesgos y gestión de suscripción. La compañía anunció 5,2 millones de dólares de financiación Seed en 2023; ACCIÓ registra además 0,9 millones de euros de capital en septiembre de 2024. La web comunica 375 clientes diarios, 90+ expertos y más de 4.000 millones de dólares procesados: son cifras corporativas sin fecha de medición ni auditoría en este corpus, y volumen procesado no equivale a ingresos.",
+          "kind": "reported",
+          "evidence": [
+            {
+              "sourceId": "inari-kitsune",
+              "quote": "Designed with a user and data-first mindset, it enables MGA, carrier and reinsurance teams to seamlessly navigate even the most complex contracts quickly and effortlessly."
+            },
+            {
+              "sourceId": "inari-seed",
+              "quote": "Established in 2017 in Barcelona by experienced re/insurance industry professionals"
+            },
+            {
+              "sourceId": "inari-seed",
+              "quote": "Barcelona, September 08 th , 2023 – inari, a core technology infrastructure provider for the global insurance and reinsurance industry, has raised $5.2 million in funding as part of their Seed round led by Caixa Capital Risc, through Criteria Venture Tech."
+            },
+            {
+              "sourceId": "inari-catalonia",
+              "quote": "0.9M € (September 2024) Capital Investors: Criteria Venture Tech, Cdti Innvierte"
+            },
+            {
+              "sourceId": "inari-about",
+              "quote": "90+ experts at your side $4bn+ processed through our platform 375 clients use our platform daily"
+            }
+          ]
+        },
+        {
+          "field": "market",
+          "value": "El cliente objetivo combina MGAs, aseguradoras y reaseguradoras con procesos complejos y sistemas existentes. La integración con flujos de suscripción podría favorecer una relación duradera, pero el corpus no demuestra retención, rentabilidad ni una ventaja competitiva frente a otras plataformas. Deben investigarse tiempo de implantación, dependencia de servicios, seguridad y valor real de la automatización.",
+          "kind": "inference",
+          "evidence": [
+            {
+              "sourceId": "inari-kitsune",
+              "quote": "Designed with a user and data-first mindset, it enables MGA, carrier and reinsurance teams to seamlessly navigate even the most complex contracts quickly and effortlessly."
+            },
+            {
+              "sourceId": "inari-seed",
+              "quote": "Inari’s products can be implemented as standalone modular solutions or seamlessly integrated alongside other technology platforms."
+            }
+          ]
+        }
+      ],
+      "research": [
+        "Solicitar métricas financieras y cohortes por segmento, país y año de implantación.",
+        "Contrastar operaciones de capital de 2023 y 2024 con documentos societarios.",
+        "Validar con clientes los tiempos de integración, costes de servicio y beneficios de automatización.",
+        "Confirmar cargos, dedicación actual y participación de los cuatro cofundadores.",
+        "Revisar seguridad, disponibilidad, protección de datos y costes operativos de los modelos de IA."
+      ],
+      "questions": [
+        "¿Qué parte de los ingresos procede de licencias recurrentes, implantación y servicios?",
+        "¿Cuál es la retención neta, el churn y la concentración de clientes?",
+        "¿Cuánto tarda una implantación y qué recursos técnicos requiere?",
+        "¿Qué mejora de resultados demuestra Kitsune frente al proceso anterior?"
+      ],
+      "gaps": [
+        "No confundir inari.io, insurtech de Barcelona, con empresas homónimas de agricultura, dispositivos médicos o software de producto. Se excluyen financiación y personas sin vínculo verificable al dominio.",
+        "El perfil antiguo de Gust muestra diez empleados y fase de prototipo; la web actual comunica 90+ expertos. No son mediciones de plantilla comparables ni se conoce el perímetro de expertos.",
+        "El anuncio de 2023 expresa 5,2 millones de dólares; ACCIÓ lista 4,8 millones de euros en septiembre de 2023. No se suman como rondas distintas ni se infiere un tipo de cambio.",
+        "ACCIÓ registra 0,9 millones de euros en septiembre de 2024. Falta el anuncio original, la etiqueta de ronda y el día exacto.",
+        "La web actual asigna COO a Alex Mora; Gust atribuye ese puesto a Jochi Jimenez en un perfil histórico. Los cargos históricos no se muestran como ejecutivos actuales.",
+        "No hay ARR, retención, márgenes, burn, runway, valoración ni cap table contrastados.",
+        "375 clientes diarios y el volumen procesado son autorreportados; faltan definiciones, fecha de corte y validación independiente.",
+        "El presupuesto del proyecto FEDER no es una ronda de capital ni un ingreso recurrente. Los resultados técnicos descritos no sustituyen una validación independiente."
+      ],
+      "reviewStatus": "pending",
+      "description": "Software de infraestructura para seguros y reaseguros; su producto Kitsune centraliza la suscripción de riesgos y los flujos de pólizas.",
+      "sector": "Insurtech · Software B2B",
+      "stage": "Seed · anunciada en 2023; aportación de 2024 sin etiqueta de ronda confirmada",
+      "location": "Barcelona · presencia operativa en Londres",
+      "founded": "2017",
+      "color": "#4482e9",
+      "overview": "Inari, vinculada al dominio inari.io y a INARI-ENSO S.L., ofrece infraestructura cloud para aseguradoras, reaseguradoras y MGAs. Kitsune cubre captura de datos, priorización de riesgos y gestión de suscripción. La compañía anunció 5,2 millones de dólares de financiación Seed en 2023; ACCIÓ registra además 0,9 millones de euros de capital en septiembre de 2024. La web comunica 375 clientes diarios, 90+ expertos y más de 4.000 millones de dólares procesados: son cifras corporativas sin fecha de medición ni auditoría en este corpus, y volumen procesado no equivale a ingresos.",
+      "market": "Interpretación: El cliente objetivo combina MGAs, aseguradoras y reaseguradoras con procesos complejos y sistemas existentes. La integración con flujos de suscripción podría favorecer una relación duradera, pero el corpus no demuestra retención, rentabilidad ni una ventaja competitiva frente a otras plataformas. Deben investigarse tiempo de implantación, dependencia de servicios, seguridad y valor real de la automatización.",
+      "founderIds": [
+        "frank-perkins",
+        "jochi-jimenez",
+        "teresa-madariaga",
+        "veronique-gob"
+      ],
+      "website": "https://www.inari.io/",
+      "team": [
+        {
+          "id": "alex-mora",
+          "name": "Alex Mora",
+          "role": "COO",
+          "group": "c-level",
+          "evidence": [
+            {
+              "sourceId": "inari-about",
+              "quote": "Alex Mora Chief Operating Officer"
+            }
+          ]
+        },
+        {
+          "id": "karina-alvarez-garcia",
+          "name": "Karina Alvarez García",
+          "role": "Product Manager",
+          "group": "team",
+          "evidence": [
+            {
+              "sourceId": "inari-about",
+              "quote": "Karina Alvarez García Product Manager"
+            }
+          ]
+        },
+        {
+          "id": "albert-diaz",
+          "name": "Albert Díaz",
+          "role": "Technology Director",
+          "group": "team",
+          "evidence": [
+            {
+              "sourceId": "inari-about",
+              "quote": "Albert Díaz Technology Director"
+            }
+          ]
+        }
+      ],
+      "investorAnswers": [
+        {
+          "id": "customer",
+          "answer": "Sí",
+          "note": "La compañía documenta aseguradoras, MGAs y reaseguradoras como clientes objetivo.",
+          "evidence": [
+            {
+              "sourceId": "inari-kitsune",
+              "quote": "Designed with a user and data-first mindset, it enables MGA, carrier and reinsurance teams to seamlessly navigate even the most complex contracts quickly and effortlessly."
+            }
+          ]
+        },
+        {
+          "id": "revenue",
+          "answer": "Desconocido",
+          "note": "No hay ingresos recurrentes contrastados; volumen procesado no equivale a facturación.",
+          "evidence": []
+        },
+        {
+          "id": "retention",
+          "answer": "Desconocido",
+          "note": "No hay métricas de retención de clientes verificables.",
+          "evidence": []
+        },
+        {
+          "id": "runway",
+          "answer": "Desconocido",
+          "note": "La financiación histórica no permite estimar caja o runway actuales.",
+          "evidence": []
+        },
+        {
+          "id": "funding",
+          "answer": "Parcial",
+          "note": "Hay anuncio corporativo, referencia del inversor y ficha institucional; falta documentación de cierre y detalle de la aportación de 2024.",
+          "evidence": [
+            {
+              "sourceId": "inari-seed",
+              "quote": "Barcelona, September 08 th , 2023 – inari, a core technology infrastructure provider for the global insurance and reinsurance industry, has raised $5.2 million in funding as part of their Seed round led by Caixa Capital Risc, through Criteria Venture Tech."
+            },
+            {
+              "sourceId": "inari-catalonia",
+              "quote": "0.9M € (September 2024) Capital Investors: Criteria Venture Tech, Cdti Innvierte"
+            }
+          ]
+        },
+        {
+          "id": "team",
+          "answer": "Parcial",
+          "note": "La web identifica el management actual; los roles operativos de tres cofundadores históricos siguen sin confirmar.",
+          "evidence": [
+            {
+              "sourceId": "inari-about",
+              "quote": "Management Team Frank Perkins Chief Executive Officer"
+            },
+            {
+              "sourceId": "inari-about",
+              "quote": "Alex Mora Chief Operating Officer"
+            },
+            {
+              "sourceId": "inari-seed",
+              "quote": "Inari was launched by Frank Perkins with three co-founders Veronique Gob , Jochi Jimenez and Teresa Madariaga ."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "founders": [
+    {
+      "id": "zakaria-mansour",
+      "name": "Zakaria Mansour",
+      "evidence": [
+        {
+          "field": "role",
+          "value": "Cofundador y CEO de bsport, según la sala de prensa y Octopus Ventures.",
+          "kind": "reported",
+          "evidence": [
+            {
+              "sourceId": "bsport-press",
+              "quote": "Zakaria Mansour CEO"
+            },
+            {
+              "sourceId": "octopus-bsport",
+              "quote": "Zakaria Mansour, Founder & CEO of bsport"
+            }
+          ]
+        },
+        {
+          "field": "overview",
+          "value": "La sala de prensa describe experiencia previa en consultoría y ventas tecnológicas, incluida una trayectoria de SDR a Head of Sales en Carts Guru. Octopus presenta su relación con los clientes como parte del relato de construcción de bsport. Esto documenta lo que compañía e inversor afirman, sin atribuirle resultados individuales ni rasgos de personalidad.",
+          "kind": "reported",
+          "evidence": [
+            {
+              "sourceId": "bsport-press",
+              "quote": "Zakaria co-founded bsport in 2019 after building his career across consulting and tech sales, including a rapid progression from SDR to Head of Sales at Carts Guru."
+            },
+            {
+              "sourceId": "octopus-bsport",
+              "quote": "In an age of automation, Zakaria’s approach is refreshingly simple: pick up the phone. Speak to customers. Stay close to the people you serve."
+            }
+          ]
+        },
+        {
+          "field": "tags",
+          "value": "Ventas tecnológicas | Relación con clientes | Liderazgo ejecutivo",
+          "kind": "inference",
+          "evidence": [
+            {
+              "sourceId": "bsport-press",
+              "quote": "Zakaria co-founded bsport in 2019 after building his career across consulting and tech sales, including a rapid progression from SDR to Head of Sales at Carts Guru."
+            },
+            {
+              "sourceId": "octopus-bsport",
+              "quote": "In an age of automation, Zakaria’s approach is refreshingly simple: pick up the phone. Speak to customers. Stay close to the people you serve."
+            }
+          ]
+        }
+      ],
+      "research": [
+        "Transcribir y contrastar la entrevista original enlazada por Octopus.",
+        "Validar trayectoria y alcance operativo actual con fuentes fechadas."
+      ],
+      "questions": [
+        "¿Qué aprendizajes de ventas trasladó a la adquisición y retención de clientes de bsport?",
+        "¿Cómo se distribuyen hoy las decisiones entre CEO, CTO y CPO?"
+      ],
+      "gaps": [
+        "El artículo de Octopus es una narración del inversor y no una transcripción de declaraciones en primera persona. No se crean beliefs a partir de esa atribución.",
+        "Faltan entrevistas transcritas, fechas de los cargos previos y evidencia de resultados atribuibles a su trabajo.",
+        "La cronología de fundación presenta diferencias entre fuentes de la propia compañía."
+      ],
+      "reviewStatus": "pending",
+      "role": "Cofundador y CEO de bsport, según la sala de prensa y Octopus Ventures.",
+      "overview": "La sala de prensa describe experiencia previa en consultoría y ventas tecnológicas, incluida una trayectoria de SDR a Head of Sales en Carts Guru. Octopus presenta su relación con los clientes como parte del relato de construcción de bsport. Esto documenta lo que compañía e inversor afirman, sin atribuirle resultados individuales ni rasgos de personalidad.",
+      "tags": [
+        "Ventas tecnológicas",
+        "Relación con clientes",
+        "Liderazgo ejecutivo"
+      ],
+      "startupIds": [
+        "bsport"
+      ],
+      "beliefs": [],
+      "closedAnswers": [
+        {
+          "id": "previous-founder",
+          "answer": "Desconocido",
+          "note": "No se documenta haber fundado otra compañía antes de bsport.",
+          "evidence": []
+        },
+        {
+          "id": "relevant-experience",
+          "answer": "Sí",
+          "note": "La biografía corporativa describe experiencia previa relacionada con su función; pendiente de contraste independiente.",
+          "evidence": [
+            {
+              "sourceId": "bsport-press",
+              "quote": "Zakaria co-founded bsport in 2019 after building his career across consulting and tech sales, including a rapid progression from SDR to Head of Sales at Carts Guru."
+            }
+          ]
+        },
+        {
+          "id": "sector-experience",
+          "answer": "Desconocido",
+          "note": "No hay experiencia previa documentada en el sector fitness y bienestar.",
+          "evidence": []
+        },
+        {
+          "id": "scaling",
+          "answer": "Desconocido",
+          "note": "La fuente no documenta su responsabilidad previa en una organización a gran escala.",
+          "evidence": []
+        },
+        {
+          "id": "prior-collaboration",
+          "answer": "Desconocido",
+          "note": "No se documenta colaboración profesional entre cofundadores anterior a bsport.",
+          "evidence": []
+        },
+        {
+          "id": "operating-role",
+          "answer": "Sí",
+          "note": "La sala de prensa le atribuye una función operativa; la vigencia requiere una fecha de corte.",
+          "evidence": [
+            {
+              "sourceId": "bsport-press",
+              "quote": "Zakaria Mansour CEO"
+            },
+            {
+              "sourceId": "octopus-bsport",
+              "quote": "Zakaria Mansour, Founder & CEO of bsport"
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "period": "Antes de bsport · sin fechas documentadas",
+          "title": "Consultoría y ventas tecnológicas",
+          "description": "La biografía menciona consultoría y progresión de SDR a Head of Sales en Carts Guru.",
+          "evidence": [
+            {
+              "sourceId": "bsport-press",
+              "quote": "Zakaria co-founded bsport in 2019 after building his career across consulting and tech sales, including a rapid progression from SDR to Head of Sales at Carts Guru."
+            }
+          ]
+        },
+        {
+          "period": "2018 / 2019 · fecha por resolver",
+          "title": "Cofundación de bsport",
+          "description": "Las dos páginas corporativas difieren en el año de origen. No se selecciona una fecha única.",
+          "evidence": [
+            {
+              "sourceId": "bsport-press",
+              "quote": "2019 bsport is founded in Paris by Zakaria Mansour and Sofian Medbouhi."
+            },
+            {
+              "sourceId": "bsport-careers",
+              "quote": "2018 A French Success Story Two friends, Zakaria Mansour and Sofian Medbouhi launched bsport to simplify studio owners’ and members’ daily life."
+            }
+          ]
+        },
+        {
+          "period": "En la fuente consultada en 2026",
+          "title": "CEO de bsport",
+          "description": "La compañía y Octopus Ventures le atribuyen el rol de CEO. La fecha es de consulta, no de nombramiento.",
+          "evidence": [
+            {
+              "sourceId": "bsport-press",
+              "quote": "Zakaria Mansour CEO"
+            },
+            {
+              "sourceId": "octopus-bsport",
+              "quote": "Zakaria Mansour, Founder & CEO of bsport"
+            }
+          ]
+        }
+      ],
+      "advantages": [
+        {
+          "title": "Experiencia comercial previa",
+          "description": "La compañía describe una trayectoria en ventas tecnológicas y un puesto de Head of Sales. Es una experiencia observable en la biografía; no demuestra por sí sola éxito comercial en bsport.",
+          "evidence": [
+            {
+              "sourceId": "bsport-press",
+              "quote": "Zakaria co-founded bsport in 2019 after building his career across consulting and tech sales, including a rapid progression from SDR to Head of Sales at Carts Guru."
+            }
+          ]
+        },
+        {
+          "title": "Relación directa con clientes, según su inversor",
+          "description": "Octopus describe una forma de trabajo cercana al cliente. Es una atribución del inversor, no una creencia declarada ni un resultado verificado.",
+          "evidence": [
+            {
+              "sourceId": "octopus-bsport",
+              "quote": "In an age of automation, Zakaria’s approach is refreshingly simple: pick up the phone. Speak to customers. Stay close to the people you serve."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sofian-medbouhi",
+      "name": "Sofian Medbouhi",
+      "evidence": [
+        {
+          "field": "role",
+          "value": "Cofundador y CTO de bsport, según la compañía.",
+          "kind": "reported",
+          "evidence": [
+            {
+              "sourceId": "bsport-press",
+              "quote": "He brought this experience to bsport, where he has served as co-founder and CTO since 2019. Sofian Medbouhi CTO"
+            }
+          ]
+        },
+        {
+          "field": "overview",
+          "value": "La compañía describe una trayectoria en investigación cuantitativa y machine learning en banca, seguida del puesto de CTO en la plataforma de trading algorítmico Codex. La biografía afirma que después se incorporó a bsport como cofundador y CTO; no permite medir calidad técnica, contribución individual ni capacidad de ejecución.",
+          "kind": "reported",
+          "evidence": [
+            {
+              "sourceId": "bsport-press",
+              "quote": "Sofian started his career in quantitative research and machine learning in banking before becoming CTO of algorithmic trading platform Codex."
+            },
+            {
+              "sourceId": "bsport-press",
+              "quote": "He brought this experience to bsport, where he has served as co-founder and CTO since 2019."
+            }
+          ]
+        },
+        {
+          "field": "tags",
+          "value": "Tecnología | Machine learning | Investigación cuantitativa",
+          "kind": "reported",
+          "evidence": [
+            {
+              "sourceId": "bsport-press",
+              "quote": "Sofian started his career in quantitative research and machine learning in banking before becoming CTO of algorithmic trading platform Codex."
+            }
+          ]
+        }
+      ],
+      "research": [
+        "Localizar entrevistas técnicas o charlas originales.",
+        "Contrastar experiencia previa y funciones actuales con fuentes independientes."
+      ],
+      "questions": [
+        "¿Cómo se organiza la responsabilidad entre CTO y VP of Engineering?",
+        "¿Cómo se evalúan fiabilidad, seguridad y rendimiento de las funciones de IA?"
+      ],
+      "gaps": [
+        "No hay declaraciones en primera persona que permitan formular beliefs.",
+        "La trayectoria y el cargo actual solo están descritos por la compañía.",
+        "Faltan fechas de cargos previos y métricas de ejecución técnica."
+      ],
+      "reviewStatus": "pending",
+      "role": "Cofundador y CTO de bsport, según la compañía.",
+      "overview": "La compañía describe una trayectoria en investigación cuantitativa y machine learning en banca, seguida del puesto de CTO en la plataforma de trading algorítmico Codex. La biografía afirma que después se incorporó a bsport como cofundador y CTO; no permite medir calidad técnica, contribución individual ni capacidad de ejecución.",
+      "tags": [
+        "Tecnología",
+        "Machine learning",
+        "Investigación cuantitativa"
+      ],
+      "startupIds": [
+        "bsport"
+      ],
+      "beliefs": [],
+      "closedAnswers": [
+        {
+          "id": "previous-founder",
+          "answer": "Desconocido",
+          "note": "No se documenta haber fundado otra compañía antes de bsport.",
+          "evidence": []
+        },
+        {
+          "id": "relevant-experience",
+          "answer": "Sí",
+          "note": "La biografía corporativa describe experiencia previa relacionada con su función; pendiente de contraste independiente.",
+          "evidence": [
+            {
+              "sourceId": "bsport-press",
+              "quote": "Sofian started his career in quantitative research and machine learning in banking before becoming CTO of algorithmic trading platform Codex."
+            }
+          ]
+        },
+        {
+          "id": "sector-experience",
+          "answer": "Desconocido",
+          "note": "No hay experiencia previa documentada en el sector fitness y bienestar.",
+          "evidence": []
+        },
+        {
+          "id": "scaling",
+          "answer": "Desconocido",
+          "note": "La fuente no documenta su responsabilidad previa en una organización a gran escala.",
+          "evidence": []
+        },
+        {
+          "id": "prior-collaboration",
+          "answer": "Desconocido",
+          "note": "No se documenta colaboración profesional entre cofundadores anterior a bsport.",
+          "evidence": []
+        },
+        {
+          "id": "operating-role",
+          "answer": "Sí",
+          "note": "La sala de prensa le atribuye una función operativa; la vigencia requiere una fecha de corte.",
+          "evidence": [
+            {
+              "sourceId": "bsport-press",
+              "quote": "He brought this experience to bsport, where he has served as co-founder and CTO since 2019. Sofian Medbouhi CTO"
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "period": "Antes de bsport · sin fechas documentadas",
+          "title": "Investigación cuantitativa y machine learning",
+          "description": "La biografía corporativa sitúa su experiencia inicial en banca.",
+          "evidence": [
+            {
+              "sourceId": "bsport-press",
+              "quote": "Sofian started his career in quantitative research and machine learning in banking before becoming CTO of algorithmic trading platform Codex."
+            }
+          ]
+        },
+        {
+          "period": "Antes de bsport · sin fechas documentadas",
+          "title": "CTO en Codex",
+          "description": "La fuente describe responsabilidad tecnológica en una plataforma de trading algorítmico.",
+          "evidence": [
+            {
+              "sourceId": "bsport-press",
+              "quote": "Sofian started his career in quantitative research and machine learning in banking before becoming CTO of algorithmic trading platform Codex."
+            }
+          ]
+        },
+        {
+          "period": "Desde 2019 · según biografía corporativa",
+          "title": "Cofundador y CTO de bsport",
+          "description": "La fuente sitúa el inicio de este rol en 2019; la cronología de origen de la empresa sigue pendiente de resolver.",
+          "evidence": [
+            {
+              "sourceId": "bsport-press",
+              "quote": "He brought this experience to bsport, where he has served as co-founder and CTO since 2019."
+            }
+          ]
+        }
+      ],
+      "advantages": [
+        {
+          "title": "Experiencia en investigación cuantitativa y machine learning",
+          "description": "La biografía describe trabajo previo en estas áreas. Su aplicación concreta a las funciones de IA de bsport no está acreditada.",
+          "evidence": [
+            {
+              "sourceId": "bsport-press",
+              "quote": "Sofian started his career in quantitative research and machine learning in banking before becoming CTO of algorithmic trading platform Codex."
+            }
+          ]
+        },
+        {
+          "title": "Responsabilidad tecnológica previa",
+          "description": "La fuente le atribuye un puesto de CTO en Codex anterior a bsport. Faltan alcance, fechas y resultados para evaluar esa experiencia.",
+          "evidence": [
+            {
+              "sourceId": "bsport-press",
+              "quote": "Sofian started his career in quantitative research and machine learning in banking before becoming CTO of algorithmic trading platform Codex."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "marc-capelo",
+      "name": "Marc Capelo",
+      "evidence": [
+        {
+          "field": "role",
+          "value": "Cofundador y CPO de bsport; la compañía sitúa su incorporación en 2022.",
+          "kind": "reported",
+          "evidence": [
+            {
+              "sourceId": "bsport-press",
+              "quote": "He first backed bsport as an investor before coming on board as co-founder and CPO in 2022. Marc Capelo CPO"
+            }
+          ]
+        },
+        {
+          "field": "overview",
+          "value": "La biografía publicada por bsport menciona experiencia en sistemas a gran escala en Criteo y Amazon, una inversión inicial en bsport y posterior incorporación como cofundador y CPO en 2022. No se documentan responsabilidades previas exactas ni resultados atribuibles a su gestión de producto.",
+          "kind": "reported",
+          "evidence": [
+            {
+              "sourceId": "bsport-press",
+              "quote": "Marc spent his early career in Silicon Valley, working on large-scale systems at Criteo and Amazon."
+            },
+            {
+              "sourceId": "bsport-press",
+              "quote": "He first backed bsport as an investor before coming on board as co-founder and CPO in 2022."
+            }
+          ]
+        },
+        {
+          "field": "tags",
+          "value": "Producto | Sistemas a gran escala",
+          "kind": "inference",
+          "evidence": [
+            {
+              "sourceId": "bsport-press",
+              "quote": "Marc spent his early career in Silicon Valley, working on large-scale systems at Criteo and Amazon."
+            },
+            {
+              "sourceId": "bsport-press",
+              "quote": "He first backed bsport as an investor before coming on board as co-founder and CPO in 2022."
+            }
+          ]
+        }
+      ],
+      "research": [
+        "Buscar entrevistas originales sobre estrategia de producto.",
+        "Contrastar cargos previos y evolución de responsabilidades en bsport."
+      ],
+      "questions": [
+        "¿Qué responsabilidades y decisiones de producto asume actualmente?",
+        "¿Qué cambió al pasar de inversor a cofundador y ejecutivo?"
+      ],
+      "gaps": [
+        "No hay declaraciones en primera persona para establecer beliefs.",
+        "La trayectoria y la incorporación se sostienen en una sola fuente corporativa sin fecha de publicación.",
+        "No se documentan métricas de producto ni su participación accionarial."
+      ],
+      "reviewStatus": "pending",
+      "role": "Cofundador y CPO de bsport; la compañía sitúa su incorporación en 2022.",
+      "overview": "La biografía publicada por bsport menciona experiencia en sistemas a gran escala en Criteo y Amazon, una inversión inicial en bsport y posterior incorporación como cofundador y CPO en 2022. No se documentan responsabilidades previas exactas ni resultados atribuibles a su gestión de producto.",
+      "tags": [
+        "Producto",
+        "Sistemas a gran escala"
+      ],
+      "startupIds": [
+        "bsport"
+      ],
+      "beliefs": [],
+      "closedAnswers": [
+        {
+          "id": "previous-founder",
+          "answer": "Desconocido",
+          "note": "No se documenta haber fundado otra compañía antes de bsport.",
+          "evidence": []
+        },
+        {
+          "id": "relevant-experience",
+          "answer": "Sí",
+          "note": "La biografía corporativa describe experiencia previa relacionada con su función; pendiente de contraste independiente.",
+          "evidence": [
+            {
+              "sourceId": "bsport-press",
+              "quote": "Marc spent his early career in Silicon Valley, working on large-scale systems at Criteo and Amazon."
+            }
+          ]
+        },
+        {
+          "id": "sector-experience",
+          "answer": "Desconocido",
+          "note": "No hay experiencia previa documentada en el sector fitness y bienestar.",
+          "evidence": []
+        },
+        {
+          "id": "scaling",
+          "answer": "Sí",
+          "note": "La fuente menciona trabajo en sistemas a gran escala en Criteo y Amazon; no acredita responsabilidad individual en su crecimiento.",
+          "evidence": [
+            {
+              "sourceId": "bsport-press",
+              "quote": "Marc spent his early career in Silicon Valley, working on large-scale systems at Criteo and Amazon."
+            }
+          ]
+        },
+        {
+          "id": "prior-collaboration",
+          "answer": "Desconocido",
+          "note": "No se documenta colaboración profesional entre cofundadores anterior a bsport.",
+          "evidence": []
+        },
+        {
+          "id": "operating-role",
+          "answer": "Sí",
+          "note": "La sala de prensa le atribuye una función operativa; la vigencia requiere una fecha de corte.",
+          "evidence": [
+            {
+              "sourceId": "bsport-press",
+              "quote": "He first backed bsport as an investor before coming on board as co-founder and CPO in 2022. Marc Capelo CPO"
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "period": "Antes de bsport · sin fechas documentadas",
+          "title": "Sistemas a gran escala",
+          "description": "La biografía menciona trabajo en Criteo y Amazon, sin detallar fechas ni responsabilidades exactas.",
+          "evidence": [
+            {
+              "sourceId": "bsport-press",
+              "quote": "Marc spent his early career in Silicon Valley, working on large-scale systems at Criteo and Amazon."
+            }
+          ]
+        },
+        {
+          "period": "Antes de 2022 · sin fecha exacta",
+          "title": "Inversor en bsport",
+          "description": "La fuente describe una inversión anterior a su incorporación operativa; no documenta fecha ni importe.",
+          "evidence": [
+            {
+              "sourceId": "bsport-press",
+              "quote": "He first backed bsport as an investor before coming on board as co-founder and CPO in 2022."
+            }
+          ]
+        },
+        {
+          "period": "2022 · según biografía corporativa",
+          "title": "Incorporación como cofundador y CPO",
+          "description": "La compañía fecha en 2022 su incorporación como cofundador y CPO.",
+          "evidence": [
+            {
+              "sourceId": "bsport-press",
+              "quote": "He first backed bsport as an investor before coming on board as co-founder and CPO in 2022."
+            }
+          ]
+        }
+      ],
+      "advantages": [
+        {
+          "title": "Exposición a sistemas a gran escala",
+          "description": "La compañía describe trabajo en Criteo y Amazon. No se extrapola de esa experiencia una contribución específica al crecimiento de bsport.",
+          "evidence": [
+            {
+              "sourceId": "bsport-press",
+              "quote": "Marc spent his early career in Silicon Valley, working on large-scale systems at Criteo and Amazon."
+            }
+          ]
+        },
+        {
+          "title": "Perspectiva de inversor y responsable de producto",
+          "description": "La fuente describe el paso de inversor a cofundador y CPO. Es una secuencia de funciones documentada, sin medir su impacto.",
+          "evidence": [
+            {
+              "sourceId": "bsport-press",
+              "quote": "He first backed bsport as an investor before coming on board as co-founder and CPO in 2022."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "frank-perkins",
+      "name": "Frank Perkins",
+      "evidence": [
+        {
+          "field": "role",
+          "value": "Cofundador y CEO · cargo mostrado en la web oficial",
+          "kind": "reported",
+          "evidence": [
+            {
+              "sourceId": "inari-about",
+              "quote": "Management Team Frank Perkins Chief Executive Officer"
+            }
+          ]
+        },
+        {
+          "field": "overview",
+          "value": "La web oficial presenta a Frank Perkins como CEO y publica una biografía en primera persona con veinte años de experiencia aseguradora y tecnológica. El perfil de Gust lo identifica como cofundador de ANV y antiguo VP de Opportunity Network. Esas experiencias son declaraciones de las fuentes, sin métricas de contribución individual contrastadas.",
+          "kind": "reported",
+          "evidence": [
+            {
+              "sourceId": "inari-seed",
+              "quote": "Inari was launched by Frank Perkins with three co-founders Veronique Gob , Jochi Jimenez and Teresa Madariaga ."
+            },
+            {
+              "sourceId": "inari-gust",
+              "quote": "Before Co-Founding Inari, Frank was Head of IT, and Co-Founder of ANV Insurance (Acquired by Amtrust) and Vice President of Opportunity Network."
+            },
+            {
+              "sourceId": "inari-about",
+              "quote": "By day I bring to inari 20 year’s experience as an insurance executive, IT engineer in cutting edge technologies as well as entrepreneur and sought-after public speaker."
+            }
+          ]
+        },
+        {
+          "field": "tags",
+          "value": "Tecnología aseguradora | Emprendimiento | Dirección ejecutiva",
+          "kind": "inference",
+          "evidence": [
+            {
+              "sourceId": "inari-gust",
+              "quote": "Before Co-Founding Inari, Frank was Head of IT, and Co-Founder of ANV Insurance (Acquired by Amtrust) and Vice President of Opportunity Network."
+            }
+          ]
+        }
+      ],
+      "research": [
+        "Contrastar trayectoria y responsabilidades con fuentes fechadas y entrevista directa."
+      ],
+      "questions": [
+        "¿Qué responsabilidades mantiene actualmente?",
+        "¿Qué resultados y decisiones son atribuibles a su trabajo?"
+      ],
+      "gaps": [
+        "Las biografías proceden de la compañía y de un perfil histórico sin fecha de actualización; falta contraste independiente.",
+        "No se documentan las fechas exactas ni resultados individuales de sus cargos anteriores."
+      ],
+      "reviewStatus": "pending",
+      "role": "Cofundador y CEO · cargo mostrado en la web oficial",
+      "overview": "La web oficial presenta a Frank Perkins como CEO y publica una biografía en primera persona con veinte años de experiencia aseguradora y tecnológica. El perfil de Gust lo identifica como cofundador de ANV y antiguo VP de Opportunity Network. Esas experiencias son declaraciones de las fuentes, sin métricas de contribución individual contrastadas.",
+      "tags": [
+        "Tecnología aseguradora",
+        "Emprendimiento",
+        "Dirección ejecutiva"
+      ],
+      "startupIds": [
+        "inari"
+      ],
+      "beliefs": [
+        {
+          "text": "Aplicar su experiencia aseguradora y tecnológica para materializar innovación en Inari.",
+          "context": "Interpretación pendiente de revisión. Declaración de la fuente: «Inari brings my passion for innovation and vision built into reality.»",
+          "contentId": "source-2e942e919134b6e4",
+          "evidence": {
+            "sourceId": "inari-about",
+            "quote": "Inari brings my passion for innovation and vision built into reality."
+          }
+        }
+      ],
+      "executiveStatus": "current",
+      "closedAnswers": [
+        {
+          "id": "previous-founder",
+          "answer": "Sí",
+          "note": "El perfil de Gust documenta participación fundadora en ANV anterior a Inari; falta contraste de fechas y alcance.",
+          "evidence": [
+            {
+              "sourceId": "inari-gust",
+              "quote": "Before Co-Founding Inari, Frank was Head of IT, and Co-Founder of ANV Insurance (Acquired by Amtrust) and Vice President of Opportunity Network."
+            }
+          ]
+        },
+        {
+          "id": "relevant-experience",
+          "answer": "Sí",
+          "note": "La fuente describe experiencia aseguradora relacionada con la función histórica; no certifica desempeño ni vigencia del cargo.",
+          "evidence": [
+            {
+              "sourceId": "inari-gust",
+              "quote": "Before Co-Founding Inari, Frank was Head of IT, and Co-Founder of ANV Insurance (Acquired by Amtrust) and Vice President of Opportunity Network."
+            }
+          ]
+        },
+        {
+          "id": "sector-experience",
+          "answer": "Sí",
+          "note": "La biografía documenta experiencia previa en seguros o reaseguros.",
+          "evidence": [
+            {
+              "sourceId": "inari-gust",
+              "quote": "Before Co-Founding Inari, Frank was Head of IT, and Co-Founder of ANV Insurance (Acquired by Amtrust) and Vice President of Opportunity Network."
+            }
+          ]
+        },
+        {
+          "id": "scaling",
+          "answer": "Desconocido",
+          "note": "No se documentan escala operativa o responsabilidad de crecimiento individual.",
+          "evidence": []
+        },
+        {
+          "id": "prior-collaboration",
+          "answer": "Parcial",
+          "note": "Ambas biografías mencionan ANV; no se han contrastado periodos de trabajo conjunto.",
+          "evidence": [
+            {
+              "sourceId": "inari-gust",
+              "quote": "Before Co-Founding Inari, Frank was Head of IT, and Co-Founder of ANV Insurance (Acquired by Amtrust) and Vice President of Opportunity Network."
+            },
+            {
+              "sourceId": "inari-gust",
+              "quote": "A member of the management team of HCC Global International and founder of ANV (acquired by AmTrust)."
+            }
+          ]
+        },
+        {
+          "id": "operating-role",
+          "answer": "Sí",
+          "note": "La web actual identifica a Frank Perkins como CEO; no se infiere fecha de nombramiento.",
+          "evidence": [
+            {
+              "sourceId": "inari-about",
+              "quote": "Management Team Frank Perkins Chief Executive Officer"
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "period": "Antes de Inari · fechas no documentadas",
+          "title": "Experiencia previa en seguros",
+          "description": "Gust menciona ANV Insurance y Opportunity Network.",
+          "evidence": [
+            {
+              "sourceId": "inari-gust",
+              "quote": "Before Co-Founding Inari, Frank was Head of IT, and Co-Founder of ANV Insurance (Acquired by Amtrust) and Vice President of Opportunity Network."
+            }
+          ]
+        },
+        {
+          "period": "2017 · año de creación de la compañía",
+          "title": "Equipo fundador de Inari",
+          "description": "El anuncio corporativo de 2023 identifica a esta persona como cofundadora. No se ha comprobado la fecha individual de incorporación.",
+          "evidence": [
+            {
+              "sourceId": "inari-seed",
+              "quote": "Established in 2017 in Barcelona by experienced re/insurance industry professionals"
+            },
+            {
+              "sourceId": "inari-seed",
+              "quote": "Inari was launched by Frank Perkins with three co-founders Veronique Gob , Jochi Jimenez and Teresa Madariaga ."
+            }
+          ]
+        },
+        {
+          "period": "2023-09-08",
+          "title": "CEO en el anuncio de la Seed",
+          "description": "El comunicado identifica a Frank Perkins como CEO y publica declaraciones suyas.",
+          "evidence": [
+            {
+              "sourceId": "inari-seed",
+              "quote": "said Frank Perkins, Chief Executive Officer at inari."
+            }
+          ]
+        },
+        {
+          "period": "Web consultada en noviembre de 2026",
+          "title": "CEO en la página actual de management",
+          "description": "La fecha es de consulta, no de nombramiento.",
+          "evidence": [
+            {
+              "sourceId": "inari-about",
+              "quote": "Management Team Frank Perkins Chief Executive Officer"
+            }
+          ]
+        }
+      ],
+      "advantages": [
+        {
+          "title": "Experiencia aseguradora y tecnológica",
+          "description": "Las fuentes describen experiencia como ejecutivo y en tecnología aseguradora. No permiten atribuirle por sí solo los resultados de la compañía.",
+          "evidence": [
+            {
+              "sourceId": "inari-gust",
+              "quote": "Before Co-Founding Inari, Frank was Head of IT, and Co-Founder of ANV Insurance (Acquired by Amtrust) and Vice President of Opportunity Network."
+            }
+          ]
+        },
+        {
+          "title": "Experiencia fundadora anterior",
+          "description": "Gust identifica participación en la fundación de ANV. La experiencia es un antecedente declarado, no una garantía de resultados.",
+          "evidence": [
+            {
+              "sourceId": "inari-gust",
+              "quote": "Before Co-Founding Inari, Frank was Head of IT, and Co-Founder of ANV Insurance (Acquired by Amtrust) and Vice President of Opportunity Network."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jochi-jimenez",
+      "name": "Jochi Jimenez",
+      "evidence": [
+        {
+          "field": "role",
+          "value": "Cofundador · COO en el perfil histórico de Gust; cargo actual sin confirmar",
+          "kind": "reported",
+          "evidence": [
+            {
+              "sourceId": "inari-gust",
+              "quote": "Jochi Jimenez COO - Co-founder"
+            }
+          ]
+        },
+        {
+          "field": "overview",
+          "value": "El anuncio de 2023 confirma su condición de cofundador. Gust describe experiencia jurídica, M&A y cumplimiento normativo, participación en HCC Global International y fundación de ANV. Su antiguo rol de COO no se considera vigente: la web actual asigna ese cargo a Alex Mora.",
+          "kind": "reported",
+          "evidence": [
+            {
+              "sourceId": "inari-seed",
+              "quote": "Inari was launched by Frank Perkins with three co-founders Veronique Gob , Jochi Jimenez and Teresa Madariaga ."
+            },
+            {
+              "sourceId": "inari-gust",
+              "quote": "A member of the management team of HCC Global International and founder of ANV (acquired by AmTrust)."
+            }
+          ]
+        },
+        {
+          "field": "tags",
+          "value": "Seguros | Legal y M&A | Emprendimiento",
+          "kind": "inference",
+          "evidence": [
+            {
+              "sourceId": "inari-gust",
+              "quote": "A member of the management team of HCC Global International and founder of ANV (acquired by AmTrust)."
+            }
+          ]
+        }
+      ],
+      "research": [
+        "Contrastar trayectoria y responsabilidades con fuentes fechadas y entrevista directa."
+      ],
+      "questions": [
+        "¿Qué responsabilidades mantiene actualmente?",
+        "¿Qué resultados y decisiones son atribuibles a su trabajo?"
+      ],
+      "gaps": [
+        "Las biografías proceden de la compañía y de un perfil histórico sin fecha de actualización; falta contraste independiente.",
+        "No se confirma un cargo operativo actual en la web de management.",
+        "No hay declaraciones en primera persona suficientes para formular beliefs."
+      ],
+      "reviewStatus": "pending",
+      "role": "Cofundador · COO en el perfil histórico de Gust; cargo actual sin confirmar",
+      "overview": "El anuncio de 2023 confirma su condición de cofundador. Gust describe experiencia jurídica, M&A y cumplimiento normativo, participación en HCC Global International y fundación de ANV. Su antiguo rol de COO no se considera vigente: la web actual asigna ese cargo a Alex Mora.",
+      "tags": [
+        "Seguros",
+        "Legal y M&A",
+        "Emprendimiento"
+      ],
+      "startupIds": [
+        "inari"
+      ],
+      "beliefs": [],
+      "executiveStatus": "historical",
+      "closedAnswers": [
+        {
+          "id": "previous-founder",
+          "answer": "Sí",
+          "note": "El perfil de Gust documenta participación fundadora en ANV anterior a Inari; falta contraste de fechas y alcance.",
+          "evidence": [
+            {
+              "sourceId": "inari-gust",
+              "quote": "A member of the management team of HCC Global International and founder of ANV (acquired by AmTrust)."
+            }
+          ]
+        },
+        {
+          "id": "relevant-experience",
+          "answer": "Sí",
+          "note": "La fuente describe experiencia aseguradora relacionada con la función histórica; no certifica desempeño ni vigencia del cargo.",
+          "evidence": [
+            {
+              "sourceId": "inari-gust",
+              "quote": "A member of the management team of HCC Global International and founder of ANV (acquired by AmTrust)."
+            }
+          ]
+        },
+        {
+          "id": "sector-experience",
+          "answer": "Sí",
+          "note": "La biografía documenta experiencia previa en seguros o reaseguros.",
+          "evidence": [
+            {
+              "sourceId": "inari-gust",
+              "quote": "A member of the management team of HCC Global International and founder of ANV (acquired by AmTrust)."
+            }
+          ]
+        },
+        {
+          "id": "scaling",
+          "answer": "Desconocido",
+          "note": "No se documentan escala operativa o responsabilidad de crecimiento individual.",
+          "evidence": []
+        },
+        {
+          "id": "prior-collaboration",
+          "answer": "Parcial",
+          "note": "Ambas biografías mencionan ANV; no se han contrastado periodos de trabajo conjunto.",
+          "evidence": [
+            {
+              "sourceId": "inari-gust",
+              "quote": "Before Co-Founding Inari, Frank was Head of IT, and Co-Founder of ANV Insurance (Acquired by Amtrust) and Vice President of Opportunity Network."
+            },
+            {
+              "sourceId": "inari-gust",
+              "quote": "A member of the management team of HCC Global International and founder of ANV (acquired by AmTrust)."
+            }
+          ]
+        },
+        {
+          "id": "operating-role",
+          "answer": "Desconocido",
+          "note": "La condición de cofundador está documentada; no se confirma una función operativa actual.",
+          "evidence": []
+        }
+      ],
+      "timeline": [
+        {
+          "period": "Antes de Inari · fechas no documentadas",
+          "title": "Experiencia previa en seguros",
+          "description": "Gust menciona asesoramiento jurídico, HCC Global International y ANV.",
+          "evidence": [
+            {
+              "sourceId": "inari-gust",
+              "quote": "A member of the management team of HCC Global International and founder of ANV (acquired by AmTrust)."
+            }
+          ]
+        },
+        {
+          "period": "2017 · año de creación de la compañía",
+          "title": "Equipo fundador de Inari",
+          "description": "El anuncio corporativo de 2023 identifica a esta persona como cofundadora. No se ha comprobado la fecha individual de incorporación.",
+          "evidence": [
+            {
+              "sourceId": "inari-seed",
+              "quote": "Established in 2017 in Barcelona by experienced re/insurance industry professionals"
+            },
+            {
+              "sourceId": "inari-seed",
+              "quote": "Inari was launched by Frank Perkins with three co-founders Veronique Gob , Jochi Jimenez and Teresa Madariaga ."
+            }
+          ]
+        },
+        {
+          "period": "Perfil histórico · sin fecha de actualización",
+          "title": "Función histórica declarada",
+          "description": "Cofundador · COO en el perfil histórico de Gust; cargo actual sin confirmar",
+          "evidence": [
+            {
+              "sourceId": "inari-gust",
+              "quote": "Jochi Jimenez COO - Co-founder"
+            }
+          ]
+        }
+      ],
+      "advantages": [
+        {
+          "title": "Experiencia jurídica y de operaciones aseguradoras",
+          "description": "Gust describe experiencia en M&A, regulación y entidades aseguradoras; no se han contrastado resultados individuales.",
+          "evidence": [
+            {
+              "sourceId": "inari-gust",
+              "quote": "A member of the management team of HCC Global International and founder of ANV (acquired by AmTrust)."
+            }
+          ]
+        },
+        {
+          "title": "Experiencia fundadora anterior",
+          "description": "Gust identifica participación en la fundación de ANV. La experiencia es un antecedente declarado, no una garantía de resultados.",
+          "evidence": [
+            {
+              "sourceId": "inari-gust",
+              "quote": "A member of the management team of HCC Global International and founder of ANV (acquired by AmTrust)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "teresa-madariaga",
+      "name": "Teresa Madariaga",
+      "evidence": [
+        {
+          "field": "role",
+          "value": "Cofundadora · CAO en el perfil histórico de Gust; cargo actual sin confirmar",
+          "kind": "reported",
+          "evidence": [
+            {
+              "sourceId": "inari-gust",
+              "quote": "Teresa Madariaga CAO - Co-founder"
+            }
+          ]
+        },
+        {
+          "field": "overview",
+          "value": "El anuncio de 2023 la identifica como cofundadora. Gust le atribuye el rol histórico de CAO y experiencia actuarial en seguros P&C, reservas, modelos de capital, Solvency II y reaseguro. No se documenta su función operativa actual en las fuentes recogidas.",
+          "kind": "reported",
+          "evidence": [
+            {
+              "sourceId": "inari-seed",
+              "quote": "Inari was launched by Frank Perkins with three co-founders Veronique Gob , Jochi Jimenez and Teresa Madariaga ."
+            },
+            {
+              "sourceId": "inari-gust",
+              "quote": "Experienced P&C actuary, with a background in Ratemaking, Reserving, Capital Modeling, Solvency II and reinsurance, and knowledge US and European markets."
+            }
+          ]
+        },
+        {
+          "field": "tags",
+          "value": "Actuarial | Reaseguro | Solvency II",
+          "kind": "inference",
+          "evidence": [
+            {
+              "sourceId": "inari-gust",
+              "quote": "Experienced P&C actuary, with a background in Ratemaking, Reserving, Capital Modeling, Solvency II and reinsurance, and knowledge US and European markets."
+            }
+          ]
+        }
+      ],
+      "research": [
+        "Contrastar trayectoria y responsabilidades con fuentes fechadas y entrevista directa."
+      ],
+      "questions": [
+        "¿Qué responsabilidades mantiene actualmente?",
+        "¿Qué resultados y decisiones son atribuibles a su trabajo?"
+      ],
+      "gaps": [
+        "Las biografías proceden de la compañía y de un perfil histórico sin fecha de actualización; falta contraste independiente.",
+        "No se confirma un cargo operativo actual en la web de management.",
+        "No hay declaraciones en primera persona suficientes para formular beliefs."
+      ],
+      "reviewStatus": "pending",
+      "role": "Cofundadora · CAO en el perfil histórico de Gust; cargo actual sin confirmar",
+      "overview": "El anuncio de 2023 la identifica como cofundadora. Gust le atribuye el rol histórico de CAO y experiencia actuarial en seguros P&C, reservas, modelos de capital, Solvency II y reaseguro. No se documenta su función operativa actual en las fuentes recogidas.",
+      "tags": [
+        "Actuarial",
+        "Reaseguro",
+        "Solvency II"
+      ],
+      "startupIds": [
+        "inari"
+      ],
+      "beliefs": [],
+      "executiveStatus": "historical",
+      "closedAnswers": [
+        {
+          "id": "previous-founder",
+          "answer": "Desconocido",
+          "note": "No se documenta otra compañía fundada antes de Inari.",
+          "evidence": []
+        },
+        {
+          "id": "relevant-experience",
+          "answer": "Sí",
+          "note": "La fuente describe experiencia aseguradora relacionada con la función histórica; no certifica desempeño ni vigencia del cargo.",
+          "evidence": [
+            {
+              "sourceId": "inari-gust",
+              "quote": "Experienced P&C actuary, with a background in Ratemaking, Reserving, Capital Modeling, Solvency II and reinsurance, and knowledge US and European markets."
+            }
+          ]
+        },
+        {
+          "id": "sector-experience",
+          "answer": "Sí",
+          "note": "La biografía documenta experiencia previa en seguros o reaseguros.",
+          "evidence": [
+            {
+              "sourceId": "inari-gust",
+              "quote": "Experienced P&C actuary, with a background in Ratemaking, Reserving, Capital Modeling, Solvency II and reinsurance, and knowledge US and European markets."
+            }
+          ]
+        },
+        {
+          "id": "scaling",
+          "answer": "Desconocido",
+          "note": "No se documentan escala operativa o responsabilidad de crecimiento individual.",
+          "evidence": []
+        },
+        {
+          "id": "prior-collaboration",
+          "answer": "Desconocido",
+          "note": "La experiencia colectiva no demuestra por sí sola colaboración anterior a Inari.",
+          "evidence": []
+        },
+        {
+          "id": "operating-role",
+          "answer": "Desconocido",
+          "note": "La condición de cofundador está documentada; no se confirma una función operativa actual.",
+          "evidence": []
+        }
+      ],
+      "timeline": [
+        {
+          "period": "Antes de Inari · fechas no documentadas",
+          "title": "Experiencia previa en seguros",
+          "description": "Gust describe experiencia actuarial en seguros P&C y reaseguro.",
+          "evidence": [
+            {
+              "sourceId": "inari-gust",
+              "quote": "Experienced P&C actuary, with a background in Ratemaking, Reserving, Capital Modeling, Solvency II and reinsurance, and knowledge US and European markets."
+            }
+          ]
+        },
+        {
+          "period": "2017 · año de creación de la compañía",
+          "title": "Equipo fundador de Inari",
+          "description": "El anuncio corporativo de 2023 identifica a esta persona como cofundadora. No se ha comprobado la fecha individual de incorporación.",
+          "evidence": [
+            {
+              "sourceId": "inari-seed",
+              "quote": "Established in 2017 in Barcelona by experienced re/insurance industry professionals"
+            },
+            {
+              "sourceId": "inari-seed",
+              "quote": "Inari was launched by Frank Perkins with three co-founders Veronique Gob , Jochi Jimenez and Teresa Madariaga ."
+            }
+          ]
+        },
+        {
+          "period": "Perfil histórico · sin fecha de actualización",
+          "title": "Función histórica declarada",
+          "description": "Cofundadora · CAO en el perfil histórico de Gust; cargo actual sin confirmar",
+          "evidence": [
+            {
+              "sourceId": "inari-gust",
+              "quote": "Teresa Madariaga CAO - Co-founder"
+            }
+          ]
+        }
+      ],
+      "advantages": [
+        {
+          "title": "Conocimiento actuarial especializado",
+          "description": "El perfil enumera experiencia en reservas, capital, Solvency II y reaseguro, relevante para un producto dirigido al sector.",
+          "evidence": [
+            {
+              "sourceId": "inari-gust",
+              "quote": "Experienced P&C actuary, with a background in Ratemaking, Reserving, Capital Modeling, Solvency II and reinsurance, and knowledge US and European markets."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "veronique-gob",
+      "name": "Veronique Gob",
+      "evidence": [
+        {
+          "field": "role",
+          "value": "Cofundadora · CDO en el perfil histórico de Gust; cargo actual sin confirmar",
+          "kind": "reported",
+          "evidence": [
+            {
+              "sourceId": "inari-gust",
+              "quote": "Veronique Gob CDO - Co-founder"
+            }
+          ]
+        },
+        {
+          "field": "overview",
+          "value": "El anuncio de 2023 la identifica como cofundadora. Gust la presenta históricamente como CDO y describe veinte años de liderazgo en finanzas y desarrollo de negocio en aseguradoras, reaseguradoras y MGAs. El significado de CDO y su función actual deben confirmarse; no se traduce automáticamente a Chief Data Officer.",
+          "kind": "reported",
+          "evidence": [
+            {
+              "sourceId": "inari-seed",
+              "quote": "Inari was launched by Frank Perkins with three co-founders Veronique Gob , Jochi Jimenez and Teresa Madariaga ."
+            },
+            {
+              "sourceId": "inari-gust",
+              "quote": "Highly qualified Finance and Business Development professional with 20 years experience in leadership roles at major Reinsurer, Insurer, MGA' organizations worldwide."
+            }
+          ]
+        },
+        {
+          "field": "tags",
+          "value": "Finanzas | Desarrollo de negocio | Seguros",
+          "kind": "inference",
+          "evidence": [
+            {
+              "sourceId": "inari-gust",
+              "quote": "Highly qualified Finance and Business Development professional with 20 years experience in leadership roles at major Reinsurer, Insurer, MGA' organizations worldwide."
+            }
+          ]
+        }
+      ],
+      "research": [
+        "Contrastar trayectoria y responsabilidades con fuentes fechadas y entrevista directa."
+      ],
+      "questions": [
+        "¿Qué responsabilidades mantiene actualmente?",
+        "¿Qué resultados y decisiones son atribuibles a su trabajo?"
+      ],
+      "gaps": [
+        "Las biografías proceden de la compañía y de un perfil histórico sin fecha de actualización; falta contraste independiente.",
+        "No se confirma un cargo operativo actual en la web de management.",
+        "No hay declaraciones en primera persona suficientes para formular beliefs."
+      ],
+      "reviewStatus": "pending",
+      "role": "Cofundadora · CDO en el perfil histórico de Gust; cargo actual sin confirmar",
+      "overview": "El anuncio de 2023 la identifica como cofundadora. Gust la presenta históricamente como CDO y describe veinte años de liderazgo en finanzas y desarrollo de negocio en aseguradoras, reaseguradoras y MGAs. El significado de CDO y su función actual deben confirmarse; no se traduce automáticamente a Chief Data Officer.",
+      "tags": [
+        "Finanzas",
+        "Desarrollo de negocio",
+        "Seguros"
+      ],
+      "startupIds": [
+        "inari"
+      ],
+      "beliefs": [],
+      "executiveStatus": "historical",
+      "closedAnswers": [
+        {
+          "id": "previous-founder",
+          "answer": "Desconocido",
+          "note": "No se documenta otra compañía fundada antes de Inari.",
+          "evidence": []
+        },
+        {
+          "id": "relevant-experience",
+          "answer": "Sí",
+          "note": "La fuente describe experiencia aseguradora relacionada con la función histórica; no certifica desempeño ni vigencia del cargo.",
+          "evidence": [
+            {
+              "sourceId": "inari-gust",
+              "quote": "Highly qualified Finance and Business Development professional with 20 years experience in leadership roles at major Reinsurer, Insurer, MGA' organizations worldwide."
+            }
+          ]
+        },
+        {
+          "id": "sector-experience",
+          "answer": "Sí",
+          "note": "La biografía documenta experiencia previa en seguros o reaseguros.",
+          "evidence": [
+            {
+              "sourceId": "inari-gust",
+              "quote": "Highly qualified Finance and Business Development professional with 20 years experience in leadership roles at major Reinsurer, Insurer, MGA' organizations worldwide."
+            }
+          ]
+        },
+        {
+          "id": "scaling",
+          "answer": "Desconocido",
+          "note": "No se documentan escala operativa o responsabilidad de crecimiento individual.",
+          "evidence": []
+        },
+        {
+          "id": "prior-collaboration",
+          "answer": "Desconocido",
+          "note": "La experiencia colectiva no demuestra por sí sola colaboración anterior a Inari.",
+          "evidence": []
+        },
+        {
+          "id": "operating-role",
+          "answer": "Desconocido",
+          "note": "La condición de cofundador está documentada; no se confirma una función operativa actual.",
+          "evidence": []
+        }
+      ],
+      "timeline": [
+        {
+          "period": "Antes de Inari · fechas no documentadas",
+          "title": "Experiencia previa en seguros",
+          "description": "Gust describe liderazgo financiero y de desarrollo de negocio en aseguradoras y reaseguradoras.",
+          "evidence": [
+            {
+              "sourceId": "inari-gust",
+              "quote": "Highly qualified Finance and Business Development professional with 20 years experience in leadership roles at major Reinsurer, Insurer, MGA' organizations worldwide."
+            }
+          ]
+        },
+        {
+          "period": "2017 · año de creación de la compañía",
+          "title": "Equipo fundador de Inari",
+          "description": "El anuncio corporativo de 2023 identifica a esta persona como cofundadora. No se ha comprobado la fecha individual de incorporación.",
+          "evidence": [
+            {
+              "sourceId": "inari-seed",
+              "quote": "Established in 2017 in Barcelona by experienced re/insurance industry professionals"
+            },
+            {
+              "sourceId": "inari-seed",
+              "quote": "Inari was launched by Frank Perkins with three co-founders Veronique Gob , Jochi Jimenez and Teresa Madariaga ."
+            }
+          ]
+        },
+        {
+          "period": "Perfil histórico · sin fecha de actualización",
+          "title": "Función histórica declarada",
+          "description": "Cofundadora · CDO en el perfil histórico de Gust; cargo actual sin confirmar",
+          "evidence": [
+            {
+              "sourceId": "inari-gust",
+              "quote": "Veronique Gob CDO - Co-founder"
+            }
+          ]
+        }
+      ],
+      "advantages": [
+        {
+          "title": "Experiencia en finanzas y desarrollo de negocio",
+          "description": "El perfil describe veinte años en funciones de liderazgo de entidades aseguradoras. No es una medida de desempeño en Inari.",
+          "evidence": [
+            {
+              "sourceId": "inari-gust",
+              "quote": "Highly qualified Finance and Business Development professional with 20 years experience in leadership roles at major Reinsurer, Insurer, MGA' organizations worldwide."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "investors": [
+    {
+      "id": "octopus-ventures",
+      "name": "Octopus Ventures",
+      "evidence": [
+        {
+          "field": "type",
+          "value": "Inversor de capital riesgo",
+          "kind": "reported",
+          "evidence": [
+            {
+              "sourceId": "bsport-series-b",
+              "quote": "Octopus Ventures, einer der größten Risikokapitalfonds in Großbritannien und Europa"
+            }
+          ]
+        },
+        {
+          "field": "description",
+          "value": "Participó en la financiación Series B de bsport. En su artículo sobre esta inversión destaca el conocimiento del cliente y la intención de rediseñar herramientas para operadores de estudios; describe su primera inversión en 2024. El texto corresponde a un caso concreto y no demuestra por sí solo la tesis general del fondo.",
+          "kind": "reported",
+          "evidence": [
+            {
+              "sourceId": "octopus-bsport",
+              "quote": "We invested in bsport because Zakaria saw what others missed: the tools shaping the wellness industry weren’t built for the people who relied on them most."
+            },
+            {
+              "sourceId": "octopus-bsport",
+              "quote": "Initial investment stage Series B First invested 2024"
+            }
+          ]
+        }
+      ],
+      "research": [
+        "Consultar la tesis y el portfolio vigentes en la web del inversor.",
+        "Contrastar su apoyo con founders de otras participadas y documentar resultados."
+      ],
+      "questions": [
+        "¿Qué métricas y riesgos determinan una inversión comparable a bsport?",
+        "¿Qué apoyo concreto ofrece en expansión internacional y contratación?",
+        "¿Cuál es su mandato actual por sector, etapa y geografía?"
+      ],
+      "gaps": [
+        "Se documenta una inversión en Series B, no un rango general de etapas. No se completa stages con un único caso.",
+        "No se conocen ticket, reservas para follow-on, geografía de inversión ni criterios de exclusión.",
+        "La fuente es parte interesada y no acredita por sí misma las cualidades del founder que describe.",
+        "Sin documentar: geography",
+        "Sin documentar: sectors",
+        "Sin documentar: stages"
+      ],
+      "reviewStatus": "pending",
+      "type": "Inversor de capital riesgo",
+      "description": "Participó en la financiación Series B de bsport. En su artículo sobre esta inversión destaca el conocimiento del cliente y la intención de rediseñar herramientas para operadores de estudios; describe su primera inversión en 2024. El texto corresponde a un caso concreto y no demuestra por sí solo la tesis general del fondo.",
+      "geography": "No documentado",
+      "sectors": [],
+      "stages": []
+    },
+    {
+      "id": "base10-partners",
+      "name": "Base10 Partners",
+      "evidence": [
+        {
+          "field": "type",
+          "value": "Inversor participante en la Series B de bsport",
+          "kind": "reported",
+          "evidence": [
+            {
+              "sourceId": "bsport-series-b",
+              "quote": "Die Finanzierung wurde von renommierten internationalen Investoren wie Base10 Partners (USA) und Octopus Ventures (Großbritannien) sowie der Stanford University unterstützt."
+            }
+          ]
+        },
+        {
+          "field": "description",
+          "value": "La sala de prensa de bsport identifica a Base10 Partners y Octopus Ventures como líderes de su Series B de 30 millones de euros. El anuncio de la compañía presenta a Base10 como un inversor interesado en automatizar sectores económicos. Falta contrastar esa descripción con el propio fondo antes de usarla como tesis general.",
+          "kind": "reported",
+          "evidence": [
+            {
+              "sourceId": "bsport-press",
+              "quote": "2024 bsport raises a €30M Series B led by Base10 Partners and Octopus Ventures."
+            },
+            {
+              "sourceId": "bsport-series-b",
+              "quote": "Base10 Partners mit Sitz in San Francisco ist bekannt für seinen innovativen Ansatz bei der Automatisierung wichtiger Wirtschaftsbereiche."
+            }
+          ]
+        }
+      ],
+      "research": [
+        "Localizar el anuncio original y la tesis publicada por Base10 Partners.",
+        "Contrastar el rol en la ronda y estudiar inversiones comparables."
+      ],
+      "questions": [
+        "¿Por qué bsport encaja en su tesis de automatización?",
+        "¿Qué métricas de producto, pagos y retención considera decisivas?",
+        "¿Cuál fue su papel y compromiso económico en la ronda?"
+      ],
+      "gaps": [
+        "No se ha recogido ninguna fuente directa de Base10 Partners.",
+        "No se conocen ticket, etapas objetivo, sectores o geografías del mandato actual.",
+        "Su participación y posicionamiento proceden del relato de bsport, no de documentación del inversor.",
+        "Sin documentar: geography",
+        "Sin documentar: sectors",
+        "Sin documentar: stages"
+      ],
+      "reviewStatus": "pending",
+      "type": "Inversor participante en la Series B de bsport",
+      "description": "La sala de prensa de bsport identifica a Base10 Partners y Octopus Ventures como líderes de su Series B de 30 millones de euros. El anuncio de la compañía presenta a Base10 como un inversor interesado en automatizar sectores económicos. Falta contrastar esa descripción con el propio fondo antes de usarla como tesis general.",
+      "geography": "No documentado",
+      "sectors": [],
+      "stages": []
+    },
+    {
+      "id": "criteria-venture-tech",
+      "name": "Criteria Venture Tech",
+      "evidence": [
+        {
+          "field": "type",
+          "value": "Fondo de capital riesgo",
+          "kind": "reported",
+          "evidence": [
+            {
+              "sourceId": "inari-seed",
+              "quote": "Criteria Venture Tech, managed by Caixa Capital Risc, is a multi-stage venture capital fund based in Spain"
+            }
+          ]
+        },
+        {
+          "field": "description",
+          "value": "El anuncio de Inari de 2023 identifica a Caixa Capital Risc, a través de Criteria Venture Tech, como líder de la Seed. La página de noticias del inversor recoge la operación; ACCIÓ lo vuelve a citar en una aportación de 2024.",
+          "kind": "reported",
+          "evidence": [
+            {
+              "sourceId": "inari-seed",
+              "quote": "Barcelona, September 08 th , 2023 – inari, a core technology infrastructure provider for the global insurance and reinsurance industry, has raised $5.2 million in funding as part of their Seed round led by Caixa Capital Risc, through Criteria Venture Tech."
+            },
+            {
+              "sourceId": "inari-catalonia",
+              "quote": "0.9M € (September 2024) Capital Investors: Criteria Venture Tech, Cdti Innvierte"
+            },
+            {
+              "sourceId": "inari-criteria",
+              "quote": "Inari · Seed Sep 8th, 2023 - Inari raises $5.2M seed round led by Criteria Ventures to transform Insurance Infrastructure market"
+            }
+          ]
+        }
+      ],
+      "research": [
+        "Consultar los anuncios originales y documentación de la inversión."
+      ],
+      "questions": [
+        "¿Cuál fue el importe aportado y su papel en las operaciones de 2023 y 2024?"
+      ],
+      "gaps": [
+        "No se infieren el ticket, el mandato ni las preferencias actuales a partir de un anuncio histórico.",
+        "Sin documentar: geography",
+        "Sin documentar: sectors",
+        "Sin documentar: stages"
+      ],
+      "reviewStatus": "pending",
+      "type": "Fondo de capital riesgo",
+      "description": "El anuncio de Inari de 2023 identifica a Caixa Capital Risc, a través de Criteria Venture Tech, como líder de la Seed. La página de noticias del inversor recoge la operación; ACCIÓ lo vuelve a citar en una aportación de 2024.",
+      "geography": "No documentado",
+      "sectors": [],
+      "stages": []
+    },
+    {
+      "id": "cdti-innvierte",
+      "name": "CDTI Innvierte",
+      "evidence": [
+        {
+          "field": "type",
+          "value": "Inversor público · identificado por ACCIÓ",
+          "kind": "reported",
+          "evidence": [
+            {
+              "sourceId": "inari-catalonia",
+              "quote": "0.9M € (September 2024) Capital Investors: Criteria Venture Tech, Cdti Innvierte"
+            }
+          ]
+        },
+        {
+          "field": "description",
+          "value": "El anuncio de 2023 cita a CDTI como participante en la ronda. ACCIÓ identifica a Cdti Innvierte en las operaciones de septiembre de 2023 y septiembre de 2024.",
+          "kind": "reported",
+          "evidence": [
+            {
+              "sourceId": "inari-seed",
+              "quote": "alongside CDTI, a public organisation for technology development in Spain, and a leading industry partner."
+            },
+            {
+              "sourceId": "inari-catalonia",
+              "quote": "0.9M € (September 2024) Capital Investors: Criteria Venture Tech, Cdti Innvierte"
+            }
+          ]
+        }
+      ],
+      "research": [
+        "Contrastar con registros y anuncios oficiales de CDTI Innvierte."
+      ],
+      "questions": [
+        "¿Qué vehículo participó y cuáles son sus derechos y compromisos?"
+      ],
+      "gaps": [
+        "No se conocen importe individual, términos ni derechos de la inversión.",
+        "Sin documentar: geography",
+        "Sin documentar: sectors",
+        "Sin documentar: stages"
+      ],
+      "reviewStatus": "pending",
+      "type": "Inversor público · identificado por ACCIÓ",
+      "description": "El anuncio de 2023 cita a CDTI como participante en la ronda. ACCIÓ identifica a Cdti Innvierte en las operaciones de septiembre de 2023 y septiembre de 2024.",
+      "geography": "No documentado",
+      "sectors": [],
+      "stages": []
+    }
+  ],
+  "content": [
+    {
+      "id": "source-30d523c90c88d9d0",
+      "title": "bsport Press Room",
+      "summary": "La sala de prensa describe el producto, presenta tres cofundadores y comunica 3.500+ estudios y presencia en 40+ países. Incluye hitos de financiación, expansión e IA, pero mezcla cronologías: la noticia de Series B aparece bajo diciembre de 2025 mientras la cronología la sitúa en 2024. Sus cifras son autorreportadas y no llevan una fecha de corte comparable. La fundación en 2019 difiere de la cronología de empleo.",
+      "date": "",
+      "format": "Documento",
+      "source": "bsport",
+      "url": "https://pro.bsport.io/press-room",
+      "startupIds": [
+        "bsport"
+      ],
+      "founderIds": [
+        "zakaria-mansour",
+        "sofian-medbouhi",
+        "marc-capelo"
+      ],
+      "investorIds": [
+        "octopus-ventures",
+        "base10-partners"
+      ],
+      "tags": [
+        "Producto",
+        "Founders",
+        "Expansión",
+        "Contradicciones"
+      ],
+      "body": "bsport is a boutique fitness and wellness management platform trusted by 3,500+ studios across 40+ countries.\n\n2019 bsport is founded in Paris by Zakaria Mansour and Sofian Medbouhi. 2022 Marc Capelo joins as co-founder.\n\n2024 bsport raises a €30M Series B led by Base10 Partners and Octopus Ventures.\n\nDecember 2025 bsport secures €30million Series B to fuel global expansion\n\n250+ team members across Barcelona, Paris, Berlin and London",
+      "evidence": [
+        {
+          "sourceId": "bsport-press",
+          "quote": "bsport is a boutique fitness and wellness management platform trusted by 3,500+ studios across 40+ countries."
+        },
+        {
+          "sourceId": "bsport-press",
+          "quote": "2019 bsport is founded in Paris by Zakaria Mansour and Sofian Medbouhi. 2022 Marc Capelo joins as co-founder."
+        },
+        {
+          "sourceId": "bsport-press",
+          "quote": "2024 bsport raises a €30M Series B led by Base10 Partners and Octopus Ventures."
+        },
+        {
+          "sourceId": "bsport-press",
+          "quote": "December 2025 bsport secures €30million Series B to fuel global expansion"
+        },
+        {
+          "sourceId": "bsport-press",
+          "quote": "250+ team members across Barcelona, Paris, Berlin and London"
+        },
+        {
+          "sourceId": "bsport-press",
+          "quote": "Xiaoyun leads Marketing at bsport, bringing 12+ years of growth and go-to-market experience from fast-scaling tech companies, including one that reached a $360M exit. Xiaoyun Tu CMO"
+        },
+        {
+          "sourceId": "bsport-press",
+          "quote": "Angela leads Design at bsport after 20+ years building UX teams at companies including Amazon."
+        },
+        {
+          "sourceId": "bsport-press",
+          "quote": "Arthur joined bsport at an early stage as CEO assistant, working directly alongside Zakaria. Since then, he's helped build the Sales team from 1 to 65 people across 6 markets, and now heads up bsport’s sales operations."
+        },
+        {
+          "sourceId": "bsport-press",
+          "quote": "Kevin leads Customer & Growth at bsport, running a team of 50+ people dedicated to supporting studios worldwide."
+        },
+        {
+          "sourceId": "bsport-press",
+          "quote": "Miquel leads Engineering at bsport, with nearly twenty years in software behind him and engineering leadership at Factorial most recently."
+        },
+        {
+          "sourceId": "bsport-press",
+          "quote": "With more than 10 years of experience turning data into insights and action, Adrien leads the Data team, building the foundations and capabilities to make data a central pillar of our platform, strategic decision-making, and the success of our partners."
+        },
+        {
+          "sourceId": "bsport-press",
+          "quote": "As Head of Finance at bsport, he combines institutional finance rigor with hands-on domain expertise from owning a Hyrox gym."
+        },
+        {
+          "sourceId": "bsport-press",
+          "quote": "Claire leads People at bsport, with a focus on building People & TA functions across Europe."
+        }
+      ],
+      "retrievedAt": "2026-11-01T11:12:39.254Z",
+      "sha256": "fe4dccbfd01dfb2f78d6c1889167b67b4a3e3b36d397db63a9a8a1c3e1b8054d",
+      "summaryKind": "llm",
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "source-9fbdf14e0a02c978",
+      "title": "Start your career at bsport - bsport",
+      "summary": "La web de empleo presenta Barcelona y París como sedes, describe la plataforma y ofrece una cronología corporativa. Sitúa el origen en 2018, la Series A en 2022 y un equipo global de 200 personas en 2026. Esas referencias difieren de la sala de prensa. Los valores de la organización no se atribuyen automáticamente a las creencias individuales de los founders.",
+      "date": "",
+      "format": "Documento",
+      "source": "bsport",
+      "url": "https://careers.bsport.io/",
+      "startupIds": [
+        "bsport"
+      ],
+      "founderIds": [
+        "zakaria-mansour",
+        "sofian-medbouhi"
+      ],
+      "investorIds": [],
+      "tags": [
+        "Trayectoria",
+        "Contratación",
+        "Sedes",
+        "Contradicciones"
+      ],
+      "body": "Headquartered in Barcelona and Paris , with newly opened offices in Berlin and London\n\n2018 A French Success Story Two friends, Zakaria Mansour and Sofian Medbouhi launched bsport to simplify studio owners’ and members’ daily life.\n\n2022 Powering Up with Series A Reaching 1,000 partners, and doubling our team strength.\n\n2026 A Global Team of 200 We reached 200 team members across the globe.",
+      "evidence": [
+        {
+          "sourceId": "bsport-careers",
+          "quote": "Headquartered in Barcelona and Paris , with newly opened offices in Berlin and London"
+        },
+        {
+          "sourceId": "bsport-careers",
+          "quote": "2018 A French Success Story Two friends, Zakaria Mansour and Sofian Medbouhi launched bsport to simplify studio owners’ and members’ daily life."
+        },
+        {
+          "sourceId": "bsport-careers",
+          "quote": "2022 Powering Up with Series A Reaching 1,000 partners, and doubling our team strength."
+        },
+        {
+          "sourceId": "bsport-careers",
+          "quote": "2026 A Global Team of 200 We reached 200 team members across the globe."
+        }
+      ],
+      "retrievedAt": "2026-11-01T11:12:39.427Z",
+      "sha256": "9fcff9080ce15b9bcdb0ada0f1945841185ad09b03885b0b901918e124095b5d",
+      "summaryKind": "llm",
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "source-d4b1995f10da8c45",
+      "title": "The Platform Redefining Fitness Studio Operations | Octopus Ventures",
+      "summary": "Octopus Ventures explica su inversión en bsport a través del relato de Zakaria Mansour: conocimiento de los clientes, construcción del producto y relación con el inversor. Declara Series B como etapa de entrada y 2024 como año de su primera inversión. Es una fuente directa del inversor, pero interesada; la narración no sustituye a una transcripción del founder ni permite atribuirle beliefs como declaraciones propias.",
+      "date": "",
+      "format": "Documento",
+      "source": "Octopus Ventures",
+      "url": "https://octopusventures.com/founder-stories/the-platform-redefining-fitness-studio-operations/",
+      "startupIds": [
+        "bsport"
+      ],
+      "founderIds": [
+        "zakaria-mansour"
+      ],
+      "investorIds": [
+        "octopus-ventures"
+      ],
+      "tags": [
+        "Inversión",
+        "Founder",
+        "Relación con clientes"
+      ],
+      "body": "Zakaria Mansour, Founder & CEO of bsport\n\nIn an age of automation, Zakaria’s approach is refreshingly simple: pick up the phone. Speak to customers. Stay close to the people you serve.\n\nWe invested in bsport because Zakaria saw what others missed: the tools shaping the wellness industry weren’t built for the people who relied on them most.\n\nInitial investment stage Series B First invested 2024",
+      "evidence": [
+        {
+          "sourceId": "octopus-bsport",
+          "quote": "Zakaria Mansour, Founder & CEO of bsport"
+        },
+        {
+          "sourceId": "octopus-bsport",
+          "quote": "In an age of automation, Zakaria’s approach is refreshingly simple: pick up the phone. Speak to customers. Stay close to the people you serve."
+        },
+        {
+          "sourceId": "octopus-bsport",
+          "quote": "We invested in bsport because Zakaria saw what others missed: the tools shaping the wellness industry weren’t built for the people who relied on them most."
+        },
+        {
+          "sourceId": "octopus-bsport",
+          "quote": "Initial investment stage Series B First invested 2024"
+        }
+      ],
+      "retrievedAt": "2026-11-01T11:12:39.878Z",
+      "sha256": "4a5c4102e9e97db0d3e1785d8751568ce16d5db790efaae8e8dee867a2522997",
+      "summaryKind": "llm",
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "source-f352130b822afbc1",
+      "title": "bsport in der Serie B 30 Millionen Euro bsport , um mit KI innovativ zu sein",
+      "summary": "El artículo alemán de bsport, fechado el 12 de diciembre de 2024, anuncia una Series B de 30 millones de euros con Base10 Partners, Octopus Ventures y Stanford University. Describe planes de expansión en Europa, Norteamérica y APAC, inversión en IA y aumento de plantilla. Son planes anunciados en 2024, no pruebas de ejecución posterior; el artículo no acredita el día legal de cierre de la ronda.",
+      "date": "2024-12-12",
+      "format": "Anuncio de financiación",
+      "source": "bsport",
+      "url": "https://pro.bsport.io/de/blog/30-mio-euro-fuer-die-zukunft-mit-ki-gestuetzten-innovationen-wellness-studios-transformieren",
+      "startupIds": [
+        "bsport"
+      ],
+      "founderIds": [],
+      "investorIds": [
+        "octopus-ventures",
+        "base10-partners"
+      ],
+      "tags": [
+        "Financiación",
+        "Series B",
+        "IA",
+        "Expansión"
+      ],
+      "body": "12. Dezember 2024 Wachstum\n\nWir haben gerade eine Serie-B-Finanzierungsrunde in Höhe von 30 Millionen Euro abgeschlossen!\n\nDie Finanzierung wurde von renommierten internationalen Investoren wie Base10 Partners (USA) und Octopus Ventures (Großbritannien) sowie der Stanford University unterstützt.\n\nDank dieser Finanzierungsrunde können wir unsere Expansion nicht nur in Europa, sondern auch in Nordamerika und im asiatisch-pazifischen Raum (APAC) vorantreiben.",
+      "evidence": [
+        {
+          "sourceId": "bsport-series-b",
+          "quote": "12. Dezember 2024 Wachstum"
+        },
+        {
+          "sourceId": "bsport-series-b",
+          "quote": "Wir haben gerade eine Serie-B-Finanzierungsrunde in Höhe von 30 Millionen Euro abgeschlossen!"
+        },
+        {
+          "sourceId": "bsport-series-b",
+          "quote": "Die Finanzierung wurde von renommierten internationalen Investoren wie Base10 Partners (USA) und Octopus Ventures (Großbritannien) sowie der Stanford University unterstützt."
+        },
+        {
+          "sourceId": "bsport-series-b",
+          "quote": "Dank dieser Finanzierungsrunde können wir unsere Expansion nicht nur in Europa, sondern auch in Nordamerika und im asiatisch-pazifischen Raum (APAC) vorantreiben."
+        }
+      ],
+      "retrievedAt": "2026-11-01T11:12:40.138Z",
+      "sha256": "6e21f7b0764f7d10949e2f468f618649864a748996cc166ccbf1b228f4bb4a30",
+      "summaryKind": "llm",
+      "reviewStatus": "pending",
+      "dateEvidence": {
+        "sourceId": "bsport-series-b",
+        "quote": "12. Dezember 2024 Wachstum",
+        "kind": "publication-date-normalized-from-source"
+      }
+    },
+    {
+      "id": "source-2e942e919134b6e4",
+      "title": "About inari | Softwares for Insurers & MGAs",
+      "summary": "La web presenta la compañía, sus métricas autorreportadas y su equipo de management. Nombra a Frank Perkins, Alex Mora, Karina Alvarez García y Albert Díaz. Las cifras de expertos, clientes y volumen procesado carecen de fecha de corte y no son ingresos verificados.",
+      "date": "",
+      "format": "Documento",
+      "source": "Inari",
+      "url": "https://www.inari.io/about-us/",
+      "startupIds": [
+        "inari"
+      ],
+      "founderIds": [
+        "frank-perkins"
+      ],
+      "investorIds": [],
+      "tags": [
+        "Compañía",
+        "Management",
+        "Métricas"
+      ],
+      "body": "Management Team Frank Perkins Chief Executive Officer\n\nBy day I bring to inari 20 year’s experience as an insurance executive, IT engineer in cutting edge technologies as well as entrepreneur and sought-after public speaker.\n\nAlex Mora Chief Operating Officer\n\nKarina Alvarez García Product Manager\n\nAlbert Díaz Technology Director\n\n90+ experts at your side $4bn+ processed through our platform 375 clients use our platform daily",
+      "evidence": [
+        {
+          "sourceId": "inari-about",
+          "quote": "Management Team Frank Perkins Chief Executive Officer"
+        },
+        {
+          "sourceId": "inari-about",
+          "quote": "By day I bring to inari 20 year’s experience as an insurance executive, IT engineer in cutting edge technologies as well as entrepreneur and sought-after public speaker."
+        },
+        {
+          "sourceId": "inari-about",
+          "quote": "Alex Mora Chief Operating Officer"
+        },
+        {
+          "sourceId": "inari-about",
+          "quote": "Karina Alvarez García Product Manager"
+        },
+        {
+          "sourceId": "inari-about",
+          "quote": "Albert Díaz Technology Director"
+        },
+        {
+          "sourceId": "inari-about",
+          "quote": "90+ experts at your side $4bn+ processed through our platform 375 clients use our platform daily"
+        }
+      ],
+      "retrievedAt": "2026-11-01T12:09:32.870Z",
+      "sha256": "f09f8ec93ad0fc6899e7d66571b0a0652f6ce611e8102816cc5f6fde31e69bed",
+      "summaryKind": "llm",
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "source-c70ff6a5a92f210a",
+      "title": "Kitsune Underwriting Workbench | Software Solutions - inari",
+      "summary": "Página de Kitsune: captura de datos, triage, reglas de suscripción y métricas de cartera. Las mejoras de productividad son afirmaciones comerciales sin metodología o evaluación independiente en el corpus.",
+      "date": "",
+      "format": "Documento",
+      "source": "Inari",
+      "url": "https://www.inari.io/kitsune-underwriting-workbench/",
+      "startupIds": [
+        "inari"
+      ],
+      "founderIds": [],
+      "investorIds": [],
+      "tags": [
+        "Producto",
+        "Kitsune",
+        "Suscripción"
+      ],
+      "body": "Designed with a user and data-first mindset, it enables MGA, carrier and reinsurance teams to seamlessly navigate even the most complex contracts quickly and effortlessly.\n\n3 minutes average time to process a policy 80% reduction of underwriting errors and incoherencies",
+      "evidence": [
+        {
+          "sourceId": "inari-kitsune",
+          "quote": "Designed with a user and data-first mindset, it enables MGA, carrier and reinsurance teams to seamlessly navigate even the most complex contracts quickly and effortlessly."
+        },
+        {
+          "sourceId": "inari-kitsune",
+          "quote": "3 minutes average time to process a policy 80% reduction of underwriting errors and incoherencies"
+        }
+      ],
+      "retrievedAt": "2026-11-01T12:09:32.895Z",
+      "sha256": "14573207904afc352b1849281cabc21873c6393500db30f20b203ac258ed6e82",
+      "summaryKind": "llm",
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "source-9b5ab6b815edf3f0",
+      "title": "Inari raises $5.2 Million Seed round to transform insurance infrastructure market - inari",
+      "summary": "Anuncio corporativo de la Seed de 5,2 millones de dólares, fechado el 8 de septiembre de 2023. Identifica a los cuatro cofundadores y a participantes de la financiación. Es una fuente primaria corporativa de un hecho histórico, no una actualización financiera actual.",
+      "date": "2023-09-08",
+      "format": "Anuncio de financiación",
+      "source": "Inari",
+      "url": "https://www.inari.io/inari-raises-5-2-million-seed-round-to-transform-insurance-infrastructure-market/",
+      "startupIds": [
+        "inari"
+      ],
+      "founderIds": [
+        "frank-perkins",
+        "jochi-jimenez",
+        "teresa-madariaga",
+        "veronique-gob"
+      ],
+      "investorIds": [
+        "criteria-venture-tech",
+        "cdti-innvierte"
+      ],
+      "tags": [
+        "Financiación",
+        "Founders",
+        "Seed"
+      ],
+      "body": "Barcelona, September 08 th , 2023 – inari, a core technology infrastructure provider for the global insurance and reinsurance industry, has raised $5.2 million in funding as part of their Seed round led by Caixa Capital Risc, through Criteria Venture Tech.\n\nInari was launched by Frank Perkins with three co-founders Veronique Gob , Jochi Jimenez and Teresa Madariaga .",
+      "evidence": [
+        {
+          "sourceId": "inari-seed",
+          "quote": "Barcelona, September 08 th , 2023 – inari, a core technology infrastructure provider for the global insurance and reinsurance industry, has raised $5.2 million in funding as part of their Seed round led by Caixa Capital Risc, through Criteria Venture Tech."
+        },
+        {
+          "sourceId": "inari-seed",
+          "quote": "Inari was launched by Frank Perkins with three co-founders Veronique Gob , Jochi Jimenez and Teresa Madariaga ."
+        },
+        {
+          "sourceId": "inari-seed",
+          "quote": "Established in 2017 in Barcelona by experienced re/insurance industry professionals"
+        },
+        {
+          "sourceId": "inari-seed",
+          "quote": "said Frank Perkins, Chief Executive Officer at inari."
+        }
+      ],
+      "retrievedAt": "2026-11-01T12:09:32.918Z",
+      "sha256": "5488f2f502aa186acac991df8150e2fa0157d57fb48542561be243e97fd033ec",
+      "summaryKind": "llm",
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "source-19eb49d181131957",
+      "title": "Inari | Barcelona, Spain Startup",
+      "summary": "Perfil de Inari con cuatro cofundadores y biografías profesionales. Sus cargos, plantilla y fase de prototipo son históricos, sin fecha de vigencia confirmada; no sustituyen el management que hoy publica la compañía.",
+      "date": "",
+      "format": "Documento",
+      "source": "Perfil de Inari en Gust",
+      "url": "https://gust.com/companies/inari",
+      "startupIds": [
+        "inari"
+      ],
+      "founderIds": [
+        "frank-perkins",
+        "jochi-jimenez",
+        "teresa-madariaga",
+        "veronique-gob"
+      ],
+      "investorIds": [],
+      "tags": [
+        "Founders",
+        "Trayectoria",
+        "Histórico"
+      ],
+      "body": "Before Co-Founding Inari, Frank was Head of IT, and Co-Founder of ANV Insurance (Acquired by Amtrust) and Vice President of Opportunity Network.\n\nA member of the management team of HCC Global International and founder of ANV (acquired by AmTrust).\n\nExperienced P&C actuary, with a background in Ratemaking, Reserving, Capital Modeling, Solvency II and reinsurance, and knowledge US and European markets.\n\nHighly qualified Finance and Business Development professional with 20 years experience in leadership roles at major Reinsurer, Insurer, MGA' organizations worldwide.",
+      "evidence": [
+        {
+          "sourceId": "inari-gust",
+          "quote": "Before Co-Founding Inari, Frank was Head of IT, and Co-Founder of ANV Insurance (Acquired by Amtrust) and Vice President of Opportunity Network."
+        },
+        {
+          "sourceId": "inari-gust",
+          "quote": "A member of the management team of HCC Global International and founder of ANV (acquired by AmTrust)."
+        },
+        {
+          "sourceId": "inari-gust",
+          "quote": "Experienced P&C actuary, with a background in Ratemaking, Reserving, Capital Modeling, Solvency II and reinsurance, and knowledge US and European markets."
+        },
+        {
+          "sourceId": "inari-gust",
+          "quote": "Highly qualified Finance and Business Development professional with 20 years experience in leadership roles at major Reinsurer, Insurer, MGA' organizations worldwide."
+        },
+        {
+          "sourceId": "inari-gust",
+          "quote": "Jochi Jimenez COO - Co-founder"
+        },
+        {
+          "sourceId": "inari-gust",
+          "quote": "Teresa Madariaga CAO - Co-founder"
+        },
+        {
+          "sourceId": "inari-gust",
+          "quote": "Veronique Gob CDO - Co-founder"
+        }
+      ],
+      "retrievedAt": "2026-11-01T12:09:33.698Z",
+      "sha256": "af01224522e47af4a2e0d2f0a418f211bd7f84b8ad0f937e2dc401554d8523f1",
+      "summaryKind": "llm",
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "source-ed1767542860cb71",
+      "title": "INARI-ENSO S.L. at Barcelona & Catalonia Startup Hub - catalonia.com",
+      "summary": "Ficha institucional de INARI-ENSO S.L. vinculada a inari.io: Barcelona, fundación en 2017, negocio B2B y operaciones de capital en septiembre de 2023 y 2024. No se conoce el día exacto ni los términos de la aportación de 2024.",
+      "date": "",
+      "format": "Documento",
+      "source": "Barcelona & Catalonia Startup Hub · ACCIÓ",
+      "url": "https://startupshub.catalonia.com/startup/barcelona/inari-enso-sl/4479",
+      "startupIds": [
+        "inari"
+      ],
+      "founderIds": [],
+      "investorIds": [
+        "criteria-venture-tech",
+        "cdti-innvierte"
+      ],
+      "tags": [
+        "Institucional",
+        "Identidad",
+        "Capital"
+      ],
+      "body": "INARI-ENSO S.L. Carrer de Balmes, 177, 1º 2ª, Despacho G 08006 Barcelona https://inari.io\n\n0.9M € (September 2024) Capital Investors: Criteria Venture Tech, Cdti Innvierte\n\n4.8M € (September 2023) Capital Investors: Criteria Venture Tech, Cdti Innvierte",
+      "evidence": [
+        {
+          "sourceId": "inari-catalonia",
+          "quote": "INARI-ENSO S.L. Carrer de Balmes, 177, 1º 2ª, Despacho G 08006 Barcelona https://inari.io"
+        },
+        {
+          "sourceId": "inari-catalonia",
+          "quote": "0.9M € (September 2024) Capital Investors: Criteria Venture Tech, Cdti Innvierte"
+        },
+        {
+          "sourceId": "inari-catalonia",
+          "quote": "4.8M € (September 2023) Capital Investors: Criteria Venture Tech, Cdti Innvierte"
+        }
+      ],
+      "retrievedAt": "2026-11-01T12:09:34.014Z",
+      "sha256": "386ca6902f3c8cad3011d5c9dfa37f350d3be8eb0d0f5bd741599c33391f6ee3",
+      "summaryKind": "llm",
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "source-b82f6960cf71f0d3",
+      "title": "CriteriaVentureTech - News",
+      "summary": "El archivo de noticias de Criteria Venture Tech incluye el anuncio de la Seed de Inari del 8 de septiembre de 2023. Confirma que el inversor publica esa participación; sigue siendo una parte interesada. Se excluyen del análisis las noticias de otras participadas.",
+      "date": "",
+      "format": "Documento",
+      "source": "Criteria Venture Tech",
+      "url": "https://www.criteriaventuretech.com/news?9d4a1015_page=4",
+      "startupIds": [
+        "inari"
+      ],
+      "founderIds": [],
+      "investorIds": [
+        "criteria-venture-tech"
+      ],
+      "tags": [
+        "Inversor",
+        "Financiación"
+      ],
+      "body": "Inari · Seed Sep 8th, 2023 - Inari raises $5.2M seed round led by Criteria Ventures to transform Insurance Infrastructure market",
+      "evidence": [
+        {
+          "sourceId": "inari-criteria",
+          "quote": "Inari · Seed Sep 8th, 2023 - Inari raises $5.2M seed round led by Criteria Ventures to transform Insurance Infrastructure market"
+        }
+      ],
+      "retrievedAt": "2026-11-01T12:09:35.082Z",
+      "sha256": "d9c418198fca59ceda04dad9400246eafe7167d437f0670fba3d8f97145bcc19",
+      "summaryKind": "llm",
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "source-c9c79ecfe53d0f97",
+      "title": "Proyecto FEDER: Diseño y desarrollo de un nuevo ecosistema inteligente y distribuido para la cobertura de riesgo y cálculo automático de los procesos internos del sector reasegurador (IDI-20250308) - inari",
+      "summary": "La compañía publica el proyecto IDI-20250308 de extracción inteligente y cálculo distribuido para reaseguro. Declara ejecución de octubre de 2024 a marzo de 2026, presupuesto de 937.499 euros y subvención equivalente de 140.624,85 euros. No se interpreta como ronda de capital ni como prueba de tracción comercial.",
+      "date": "2026-06-10",
+      "format": "Documento",
+      "source": "Inari",
+      "url": "https://www.inari.io/diseno-y-desarrollo-de-un-nuevo-ecosistema-inteligente-y-distribuido-para-la-cobertura-de-riesgo-y-calculo-automatico-de-los-procesos-internos-del-sector-reaseguradior-idi-20250308/",
+      "startupIds": [
+        "inari"
+      ],
+      "founderIds": [],
+      "investorIds": [],
+      "tags": [
+        "I+D",
+        "IA",
+        "Reaseguro"
+      ],
+      "body": "Plazo de ejecución del proyecto: 02/10/2024 – 31/03/2026 Presupuesto del proyecto: 937.499,00€ Subvención equivalente: 140.624,85€\n\nDesarrollo de un subsistema de extracción automática de datos que, mediante IA generativa (RAG sobre LLM), interprete documentos heterogéneos (pólizas, SOV, correos) y genere borradores de pólizas y Binders de forma autónoma.",
+      "evidence": [
+        {
+          "sourceId": "inari-feder",
+          "quote": "Plazo de ejecución del proyecto: 02/10/2024 – 31/03/2026 Presupuesto del proyecto: 937.499,00€ Subvención equivalente: 140.624,85€"
+        },
+        {
+          "sourceId": "inari-feder",
+          "quote": "Desarrollo de un subsistema de extracción automática de datos que, mediante IA generativa (RAG sobre LLM), interprete documentos heterogéneos (pólizas, SOV, correos) y genere borradores de pólizas y Binders de forma autónoma."
+        }
+      ],
+      "retrievedAt": "2026-11-01T12:09:35.105Z",
+      "sha256": "915b3f23b3c0285fa6746f6cc6e44b55626b797b51c5617efa4148820a91bdb1",
+      "summaryKind": "llm",
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "source-43d5b2f68f0a31b3",
+      "title": "News & Events - Inari",
+      "summary": "El índice de contenidos muestra actividad editorial en 2026 y enlaza el proyecto FEDER. La publicación de artículos de mercado no se convierte automáticamente en señales de crecimiento o lanzamientos de producto.",
+      "date": "",
+      "format": "Documento",
+      "source": "Inari",
+      "url": "https://www.inari.io/news-events/",
+      "startupIds": [
+        "inari"
+      ],
+      "founderIds": [],
+      "investorIds": [],
+      "tags": [
+        "Actividad editorial",
+        "Mercado"
+      ],
+      "body": "The MGA Tech Stack Problem: Why MGAs Keep Outgrowing Their Tools 25.06.26\n\nScaling MGA Performance: Why Connected Operations Matter More Than Growth Alone 04.06.26",
+      "evidence": [
+        {
+          "sourceId": "inari-news",
+          "quote": "The MGA Tech Stack Problem: Why MGAs Keep Outgrowing Their Tools 25.06.26"
+        },
+        {
+          "sourceId": "inari-news",
+          "quote": "Scaling MGA Performance: Why Connected Operations Matter More Than Growth Alone 04.06.26"
+        }
+      ],
+      "retrievedAt": "2026-11-01T12:09:35.126Z",
+      "sha256": "59db04754fe15b172efcabbe592382b44ca35cc4adcfb5640e27b10c2b86c093",
+      "summaryKind": "llm",
+      "reviewStatus": "pending"
+    }
+  ],
+  "signals": [
+    {
+      "id": "bsport-series-b-anuncio-2024",
+      "startupId": "bsport",
+      "sourceId": "bsport-series-b",
+      "title": "Bsport anuncia una Series B de 30 millones de euros",
+      "date": "2024-12-12",
+      "type": "Financiación",
+      "summary": "En un artículo fechado el 12 de diciembre de 2024, bsport anuncia una ronda Series B de 30 millones de euros con Base10 Partners, Octopus Ventures y Stanford University. La fecha corresponde al anuncio del artículo, no a un cierre legal comprobado. Es una señal histórica, no una novedad de 2026.",
+      "why": "Interpretación: la financiación abre preguntas sobre la ejecución de la expansión y la eficiencia del capital desde el anuncio. El importe no demuestra por sí solo tracción, rentabilidad ni menor riesgo.",
+      "next": "Contrastar el anuncio original de cada inversor, resolver la fecha divergente en la sala de prensa y solicitar métricas de crecimiento, retención y uso del capital posteriores a la ronda.",
+      "evidence": [
+        {
+          "sourceId": "bsport-series-b",
+          "quote": "12. Dezember 2024 Wachstum"
+        },
+        {
+          "sourceId": "bsport-series-b",
+          "quote": "Wir haben gerade eine Serie-B-Finanzierungsrunde in Höhe von 30 Millionen Euro abgeschlossen!"
+        },
+        {
+          "sourceId": "bsport-series-b",
+          "quote": "Die Finanzierung wurde von renommierten internationalen Investoren wie Base10 Partners (USA) und Octopus Ventures (Großbritannien) sowie der Stanford University unterstützt."
+        }
+      ],
+      "contentId": "source-f352130b822afbc1",
+      "status": "Extraída de fuente · pendiente de revisión"
+    },
+    {
+      "id": "inari-seed-anuncio-2023",
+      "startupId": "inari",
+      "sourceId": "inari-seed",
+      "title": "Inari anuncia una Seed de 5,2 millones de dólares",
+      "date": "2023-09-08",
+      "type": "Financiación",
+      "summary": "El anuncio del 8 de septiembre de 2023 identifica a Caixa Capital Risc, vía Criteria Venture Tech, como líder, junto a CDTI y un socio industrial no nombrado. Es una señal histórica; no demuestra disponibilidad de caja actual.",
+      "why": "Interpretación: aporta contexto sobre respaldo financiero y planes de expansión. Es necesario contrastar qué crecimiento y eficiencia produjo desde entonces.",
+      "next": "Verificar documentos de cierre, uso del capital y relación con la aportación de septiembre de 2024 registrada por ACCIÓ.",
+      "evidence": [
+        {
+          "sourceId": "inari-seed",
+          "quote": "Barcelona, September 08 th , 2023 – inari, a core technology infrastructure provider for the global insurance and reinsurance industry, has raised $5.2 million in funding as part of their Seed round led by Caixa Capital Risc, through Criteria Venture Tech."
+        }
+      ],
+      "contentId": "source-9b5ab6b815edf3f0",
+      "status": "Extraída de fuente · pendiente de revisión"
+    }
+  ],
+  "metadata": {
+    "mode": "research",
+    "generatedAt": "2026-11-01T12:12:55.838Z",
+    "companiesProcessed": 2,
+    "reviewStatus": "pending",
+    "conflicts": [],
+    "sourceCount": 12,
+    "datasets": [
+      {
+        "file": "bsport.json",
+        "startupIds": [
+          "bsport"
+        ],
+        "mode": "research",
+        "generatedAt": "2026-11-01T11:21:14.851Z",
+        "collectedAt": "2026-11-01T11:12:38.859Z",
+        "sourceCount": 4,
+        "failedSourceCount": 0,
+        "reviewStatus": "pending",
+        "analysisMethod": "assistant-in-session",
+        "analysisInput": "bsport-live-20261101/bundle.json",
+        "analysisVersion": "bsport-20261101",
+        "notes": [
+          "Análisis realizado sobre el corpus descargado; no se ejecutó una llamada externa al proveedor LLM.",
+          "Las afirmaciones siguen pendientes de revisión independiente.",
+          "La señal de financiación corresponde a un anuncio histórico de 2024."
+        ]
+      },
+      {
+        "file": "inari.json",
+        "startupIds": [
+          "inari"
+        ],
+        "mode": "research",
+        "generatedAt": "2026-11-01T12:12:19.276Z",
+        "collectedAt": "2026-11-01T12:09:32.655Z",
+        "sourceCount": 8,
+        "failedSourceCount": 0,
+        "reviewStatus": "pending",
+        "analysisMethod": "assistant-in-session",
+        "analysisVersion": "inari-20261101",
+        "website": "https://www.inari.io/",
+        "notes": [
+          "Corpus de ocho fuentes públicas; análisis del asistente sin llamada adicional a una API LLM.",
+          "Los cargos de Gust son históricos; solo Frank Perkins y Alex Mora se presentan como C-Level operativo actual.",
+          "La aportación de 2024 tiene precisión mensual y no se ha fabricado un día para crear una señal."
+        ]
+      }
+    ]
+  }
+}

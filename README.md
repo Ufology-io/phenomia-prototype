@@ -1,15 +1,23 @@
 # Phenomia
 
-Investment intelligence prototype.
+Investment intelligence prototype — static HTML, CSS and JavaScript (ES modules).
 
-## Migration status
+## Local development
 
-The original source code has not been imported yet. The `site/` directory will contain the static site to publish; `site/index.html` must exist before deployment. No reconstructed placeholder is published.
+```sh
+python3 -m http.server 8000 --directory site
+```
 
-## GitHub Pages
+Open http://localhost:8000/ in a browser. No npm dependencies or build step are needed.
 
-In Settings → Pages → Build and deployment, select **GitHub Actions**. The workflow validates the static site on pull requests and publishes changes to `main`. If the original project requires a build step, adapt the workflow to build its actual framework and upload its output instead of `site/`.
+## Deployment
 
-Expected site URL: https://ufology-io.github.io/phenomia-prototype/
+GitHub Pages deploys the `site/` directory using GitHub Actions on pushes to `main`. Pull requests run validation; manual deployment is available in Actions.
 
-Use relative asset paths and keep secrets and private data out of this public repository.
+Production: https://ufology-io.github.io/phenomia-prototype/
+
+## Data and scope
+
+The recovered application defaults to `site/data/research.json`. Additional datasets: `demo.json`, `bsport.json` and `inari.json` (select with `?dataset=demo`, `?dataset=bsport` or `?dataset=inari`). The CSV example is derived from the demo startups collection. Profiles and follows are stored in browser localStorage; imported datasets are held in memory. Semantic search and MCP require a future backend.
+
+This migration retains the recovered JavaScript, CSS and JSON data, uses a clean HTML entry point and omits the original hosting platform's injected widgets and challenge scripts. Google Fonts remains an external stylesheet dependency. The site and its datasets are public; do not commit secrets or private information.

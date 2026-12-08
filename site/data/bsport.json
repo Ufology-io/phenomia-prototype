@@ -1,0 +1,1237 @@
+{
+  "startups": [
+    {
+      "id": "bsport",
+      "name": "bsport",
+      "evidence": [
+        {
+          "field": "description",
+          "value": "Plataforma de gestión y marketing para estudios boutique de fitness y bienestar; reúne reservas, horarios, pagos, personal e informes.",
+          "kind": "reported",
+          "evidence": [
+            {
+              "sourceId": "bsport-press",
+              "quote": "With focused AI built into key workflows, bsport connects bookings, scheduling, payments, marketing, staff management and reporting in one platform."
+            }
+          ]
+        },
+        {
+          "field": "sector",
+          "value": "Software para fitness y bienestar",
+          "kind": "reported",
+          "evidence": [
+            {
+              "sourceId": "bsport-press",
+              "quote": "bsport is a boutique fitness and wellness management platform trusted by 3,500+ studios across 40+ countries."
+            }
+          ]
+        },
+        {
+          "field": "stage",
+          "value": "Series B · anunciada en 2024; no se ha comprobado una ronda posterior",
+          "kind": "reported",
+          "evidence": [
+            {
+              "sourceId": "bsport-press",
+              "quote": "2024 bsport raises a €30M Series B led by Base10 Partners and Octopus Ventures."
+            },
+            {
+              "sourceId": "octopus-bsport",
+              "quote": "Initial investment stage Series B First invested 2024"
+            }
+          ]
+        },
+        {
+          "field": "location",
+          "value": "Barcelona y París · sedes declaradas por la compañía",
+          "kind": "reported",
+          "evidence": [
+            {
+              "sourceId": "bsport-careers",
+              "quote": "Headquartered in Barcelona and Paris , with newly opened offices in Berlin and London"
+            }
+          ]
+        },
+        {
+          "field": "overview",
+          "value": "La compañía comercializa una plataforma para centralizar la operación de estudios de fitness y bienestar. Declara más de 3.500 estudios en más de 40 países y capacidades de IA en sus flujos de trabajo; son cifras y funcionalidades autorreportadas, sin fecha de medición ni validación independiente en este corpus. El anuncio de su Series B describe financiación de 30 millones de euros y planes de expansión e inversión en IA.",
+          "kind": "reported",
+          "evidence": [
+            {
+              "sourceId": "bsport-press",
+              "quote": "bsport is a boutique fitness and wellness management platform trusted by 3,500+ studios across 40+ countries."
+            },
+            {
+              "sourceId": "bsport-press",
+              "quote": "With focused AI built into key workflows, bsport connects bookings, scheduling, payments, marketing, staff management and reporting in one platform."
+            },
+            {
+              "sourceId": "bsport-series-b",
+              "quote": "Wir haben gerade eine Serie-B-Finanzierungsrunde in Höhe von 30 Millionen Euro abgeschlossen!"
+            }
+          ]
+        },
+        {
+          "field": "market",
+          "value": "El producto se dirige a estudios boutique independientes y marcas con varias ubicaciones. Integrar pagos, reservas y marketing podría favorecer la venta de módulos y la permanencia del cliente, pero este corpus no demuestra ese efecto ni permite estimar cuota, tamaño del mercado o ventaja competitiva. La expansión internacional abre preguntas sobre soporte local, adquisición y rentabilidad por país.",
+          "kind": "inference",
+          "evidence": [
+            {
+              "sourceId": "bsport-press",
+              "quote": "Trusted by founder-led studios and growing franchises across 40 countries, from independent Pilates and yoga studios to multi-location brands."
+            },
+            {
+              "sourceId": "bsport-press",
+              "quote": "With focused AI built into key workflows, bsport connects bookings, scheduling, payments, marketing, staff management and reporting in one platform."
+            },
+            {
+              "sourceId": "bsport-series-b",
+              "quote": "Dank dieser Finanzierungsrunde können wir unsere Expansion nicht nur in Europa, sondern auch in Nordamerika und im asiatisch-pazifischen Raum (APAC) vorantreiben."
+            }
+          ]
+        }
+      ],
+      "research": [
+        "Contrastar fecha de constitución, inicio comercial y financiación con registros y documentos societarios.",
+        "Solicitar métricas financieras y cohortes de retención con fecha de corte.",
+        "Entrevistar a clientes actuales y antiguos para contrastar adopción, costes de cambio y soporte.",
+        "Comparar producto, precios y distribución con alternativas del segmento boutique fitness.",
+        "Revisar los anuncios originales de IA y expansión para separar planes de resultados ejecutados."
+      ],
+      "questions": [
+        "¿Cuál es el ARR actual y qué proporción procede de suscripciones, pagos y otros servicios?",
+        "¿Cuál es la retención bruta y neta por cohorte, tamaño de estudio y país?",
+        "¿Qué coste de adquisición y plazo de recuperación tiene cada mercado?",
+        "¿Cómo se define un estudio activo y a qué fecha corresponden los 3.500+ estudios comunicados?",
+        "¿Qué resultados medibles generan las funciones de IA y cuántos clientes las utilizan?",
+        "¿Cómo se reparte el crecimiento entre nuevos clientes, expansión de cuentas y cambios de precio?"
+      ],
+      "gaps": [
+        "Año de fundación contradictorio: la sala de prensa indica 2019; la cronología de empleo sitúa el inicio en 2018. Se omite founded hasta resolver la diferencia.",
+        "La sala de prensa ubica la Series A en 2023 y empleo la ubica en 2022; no se resuelve la fecha con estas fuentes.",
+        "La sala de prensa sitúa la Series B en su cronología de 2024, pero una entrada de noticias de la misma página lleva December 2025. El artículo alemán está fechado 12 de diciembre de 2024. Se conserva como fecha del anuncio de ese artículo, no como fecha legal del cierre.",
+        "Plantilla sin fecha de medición comparable: sala de prensa comunica 250+ personas y empleo menciona un equipo global de 200 en 2026.",
+        "No hay ARR, márgenes, retención, churn, valoración, cap table, burn ni runway documentados.",
+        "Las cifras de estudios y países están autorreportadas; falta definir clientes activos y fecha de corte.",
+        "No se han verificado rondas posteriores a la Series B ni la situación financiera actual.",
+        "Las cuatro fuentes proceden de la compañía o de un inversor; no hay validación independiente en el corpus.",
+        "Lanzamiento en EE. UU., novedades de IA y oficinas carecen de día exacto verificable; no se crean señales fechadas para esos hitos.",
+        "Sin documentar: founded"
+      ],
+      "reviewStatus": "pending",
+      "description": "Plataforma de gestión y marketing para estudios boutique de fitness y bienestar; reúne reservas, horarios, pagos, personal e informes.",
+      "sector": "Software para fitness y bienestar",
+      "stage": "Series B · anunciada en 2024; no se ha comprobado una ronda posterior",
+      "location": "Barcelona y París · sedes declaradas por la compañía",
+      "founded": "No documentado",
+      "color": "#7860ff",
+      "overview": "La compañía comercializa una plataforma para centralizar la operación de estudios de fitness y bienestar. Declara más de 3.500 estudios en más de 40 países y capacidades de IA en sus flujos de trabajo; son cifras y funcionalidades autorreportadas, sin fecha de medición ni validación independiente en este corpus. El anuncio de su Series B describe financiación de 30 millones de euros y planes de expansión e inversión en IA.",
+      "market": "Interpretación: El producto se dirige a estudios boutique independientes y marcas con varias ubicaciones. Integrar pagos, reservas y marketing podría favorecer la venta de módulos y la permanencia del cliente, pero este corpus no demuestra ese efecto ni permite estimar cuota, tamaño del mercado o ventaja competitiva. La expansión internacional abre preguntas sobre soporte local, adquisición y rentabilidad por país.",
+      "founderIds": [
+        "zakaria-mansour",
+        "sofian-medbouhi",
+        "marc-capelo"
+      ],
+      "team": [
+        {
+          "id": "xiaoyun-tu",
+          "name": "Xiaoyun Tu",
+          "role": "CMO",
+          "group": "c-level",
+          "evidence": [
+            {
+              "sourceId": "bsport-press",
+              "quote": "Xiaoyun leads Marketing at bsport, bringing 12+ years of growth and go-to-market experience from fast-scaling tech companies, including one that reached a $360M exit. Xiaoyun Tu CMO"
+            }
+          ]
+        },
+        {
+          "id": "angela-pesta",
+          "name": "Angela Pesta",
+          "role": "CDO · Design",
+          "group": "c-level",
+          "evidence": [
+            {
+              "sourceId": "bsport-press",
+              "quote": "Angela leads Design at bsport after 20+ years building UX teams at companies including Amazon."
+            }
+          ]
+        },
+        {
+          "id": "arthur-conde",
+          "name": "Arthur Condé",
+          "role": "Head of Sales",
+          "group": "team",
+          "evidence": [
+            {
+              "sourceId": "bsport-press",
+              "quote": "Arthur joined bsport at an early stage as CEO assistant, working directly alongside Zakaria. Since then, he's helped build the Sales team from 1 to 65 people across 6 markets, and now heads up bsport’s sales operations."
+            }
+          ]
+        },
+        {
+          "id": "kevin-bagayoko",
+          "name": "Kevin Bagayoko",
+          "role": "VP Customer & Growth",
+          "group": "team",
+          "evidence": [
+            {
+              "sourceId": "bsport-press",
+              "quote": "Kevin leads Customer & Growth at bsport, running a team of 50+ people dedicated to supporting studios worldwide."
+            }
+          ]
+        },
+        {
+          "id": "miquel-gonzalez-prats",
+          "name": "Miquel Gonzalez Prats",
+          "role": "VP of Engineering",
+          "group": "team",
+          "evidence": [
+            {
+              "sourceId": "bsport-press",
+              "quote": "Miquel leads Engineering at bsport, with nearly twenty years in software behind him and engineering leadership at Factorial most recently."
+            }
+          ]
+        },
+        {
+          "id": "adrien-marteau",
+          "name": "Adrien Marteau",
+          "role": "Head of Data",
+          "group": "team",
+          "evidence": [
+            {
+              "sourceId": "bsport-press",
+              "quote": "With more than 10 years of experience turning data into insights and action, Adrien leads the Data team, building the foundations and capabilities to make data a central pillar of our platform, strategic decision-making, and the success of our partners."
+            }
+          ]
+        },
+        {
+          "id": "malik-soukri",
+          "name": "Malik Soukri",
+          "role": "Head of Finance",
+          "group": "team",
+          "evidence": [
+            {
+              "sourceId": "bsport-press",
+              "quote": "As Head of Finance at bsport, he combines institutional finance rigor with hands-on domain expertise from owning a Hyrox gym."
+            }
+          ]
+        },
+        {
+          "id": "claire-andrews",
+          "name": "Claire Andrews",
+          "role": "People Manager",
+          "group": "team",
+          "evidence": [
+            {
+              "sourceId": "bsport-press",
+              "quote": "Claire leads People at bsport, with a focus on building People & TA functions across Europe."
+            }
+          ]
+        }
+      ],
+      "investorAnswers": [
+        {
+          "id": "customer",
+          "answer": "Sí",
+          "note": "La compañía identifica estudios boutique de fitness y bienestar como cliente objetivo.",
+          "evidence": [
+            {
+              "sourceId": "bsport-press",
+              "quote": "bsport is a boutique fitness and wellness management platform trusted by 3,500+ studios across 40+ countries."
+            }
+          ]
+        },
+        {
+          "id": "revenue",
+          "answer": "Desconocido",
+          "note": "El corpus no contiene ingresos recurrentes verificados.",
+          "evidence": []
+        },
+        {
+          "id": "retention",
+          "answer": "Desconocido",
+          "note": "No se aportan cohortes ni tasas de retención de clientes.",
+          "evidence": []
+        },
+        {
+          "id": "runway",
+          "answer": "Desconocido",
+          "note": "No se documentan caja, burn ni runway actuales.",
+          "evidence": []
+        },
+        {
+          "id": "funding",
+          "answer": "Parcial",
+          "note": "Hay anuncios de financiación, pero su cronología presenta discrepancias y no se han contrastado documentos de cierre.",
+          "evidence": [
+            {
+              "sourceId": "bsport-press",
+              "quote": "2024 bsport raises a €30M Series B led by Base10 Partners and Octopus Ventures."
+            },
+            {
+              "sourceId": "bsport-press",
+              "quote": "December 2025 bsport secures €30million Series B to fuel global expansion"
+            }
+          ]
+        },
+        {
+          "id": "team",
+          "answer": "Parcial",
+          "note": "La sala de prensa describe funciones directivas; falta una fecha de corte y validación independiente de su vigencia.",
+          "evidence": [
+            {
+              "sourceId": "bsport-press",
+              "quote": "Zakaria Mansour CEO"
+            },
+            {
+              "sourceId": "bsport-press",
+              "quote": "He brought this experience to bsport, where he has served as co-founder and CTO since 2019."
+            },
+            {
+              "sourceId": "bsport-press",
+              "quote": "He first backed bsport as an investor before coming on board as co-founder and CPO in 2022."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "founders": [
+    {
+      "id": "zakaria-mansour",
+      "name": "Zakaria Mansour",
+      "evidence": [
+        {
+          "field": "role",
+          "value": "Cofundador y CEO de bsport, según la sala de prensa y Octopus Ventures.",
+          "kind": "reported",
+          "evidence": [
+            {
+              "sourceId": "bsport-press",
+              "quote": "Zakaria Mansour CEO"
+            },
+            {
+              "sourceId": "octopus-bsport",
+              "quote": "Zakaria Mansour, Founder & CEO of bsport"
+            }
+          ]
+        },
+        {
+          "field": "overview",
+          "value": "La sala de prensa describe experiencia previa en consultoría y ventas tecnológicas, incluida una trayectoria de SDR a Head of Sales en Carts Guru. Octopus presenta su relación con los clientes como parte del relato de construcción de bsport. Esto documenta lo que compañía e inversor afirman, sin atribuirle resultados individuales ni rasgos de personalidad.",
+          "kind": "reported",
+          "evidence": [
+            {
+              "sourceId": "bsport-press",
+              "quote": "Zakaria co-founded bsport in 2019 after building his career across consulting and tech sales, including a rapid progression from SDR to Head of Sales at Carts Guru."
+            },
+            {
+              "sourceId": "octopus-bsport",
+              "quote": "In an age of automation, Zakaria’s approach is refreshingly simple: pick up the phone. Speak to customers. Stay close to the people you serve."
+            }
+          ]
+        },
+        {
+          "field": "tags",
+          "value": "Ventas tecnológicas | Relación con clientes | Liderazgo ejecutivo",
+          "kind": "inference",
+          "evidence": [
+            {
+              "sourceId": "bsport-press",
+              "quote": "Zakaria co-founded bsport in 2019 after building his career across consulting and tech sales, including a rapid progression from SDR to Head of Sales at Carts Guru."
+            },
+            {
+              "sourceId": "octopus-bsport",
+              "quote": "In an age of automation, Zakaria’s approach is refreshingly simple: pick up the phone. Speak to customers. Stay close to the people you serve."
+            }
+          ]
+        }
+      ],
+      "research": [
+        "Transcribir y contrastar la entrevista original enlazada por Octopus.",
+        "Validar trayectoria y alcance operativo actual con fuentes fechadas."
+      ],
+      "questions": [
+        "¿Qué aprendizajes de ventas trasladó a la adquisición y retención de clientes de bsport?",
+        "¿Cómo se distribuyen hoy las decisiones entre CEO, CTO y CPO?"
+      ],
+      "gaps": [
+        "El artículo de Octopus es una narración del inversor y no una transcripción de declaraciones en primera persona. No se crean beliefs a partir de esa atribución.",
+        "Faltan entrevistas transcritas, fechas de los cargos previos y evidencia de resultados atribuibles a su trabajo.",
+        "La cronología de fundación presenta diferencias entre fuentes de la propia compañía."
+      ],
+      "reviewStatus": "pending",
+      "role": "Cofundador y CEO de bsport, según la sala de prensa y Octopus Ventures.",
+      "overview": "La sala de prensa describe experiencia previa en consultoría y ventas tecnológicas, incluida una trayectoria de SDR a Head of Sales en Carts Guru. Octopus presenta su relación con los clientes como parte del relato de construcción de bsport. Esto documenta lo que compañía e inversor afirman, sin atribuirle resultados individuales ni rasgos de personalidad.",
+      "tags": [
+        "Ventas tecnológicas",
+        "Relación con clientes",
+        "Liderazgo ejecutivo"
+      ],
+      "startupIds": [
+        "bsport"
+      ],
+      "beliefs": [],
+      "closedAnswers": [
+        {
+          "id": "previous-founder",
+          "answer": "Desconocido",
+          "note": "No se documenta haber fundado otra compañía antes de bsport.",
+          "evidence": []
+        },
+        {
+          "id": "relevant-experience",
+          "answer": "Sí",
+          "note": "La biografía corporativa describe experiencia previa relacionada con su función; pendiente de contraste independiente.",
+          "evidence": [
+            {
+              "sourceId": "bsport-press",
+              "quote": "Zakaria co-founded bsport in 2019 after building his career across consulting and tech sales, including a rapid progression from SDR to Head of Sales at Carts Guru."
+            }
+          ]
+        },
+        {
+          "id": "sector-experience",
+          "answer": "Desconocido",
+          "note": "No hay experiencia previa documentada en el sector fitness y bienestar.",
+          "evidence": []
+        },
+        {
+          "id": "scaling",
+          "answer": "Desconocido",
+          "note": "La fuente no documenta su responsabilidad previa en una organización a gran escala.",
+          "evidence": []
+        },
+        {
+          "id": "prior-collaboration",
+          "answer": "Desconocido",
+          "note": "No se documenta colaboración profesional entre cofundadores anterior a bsport.",
+          "evidence": []
+        },
+        {
+          "id": "operating-role",
+          "answer": "Sí",
+          "note": "La sala de prensa le atribuye una función operativa; la vigencia requiere una fecha de corte.",
+          "evidence": [
+            {
+              "sourceId": "bsport-press",
+              "quote": "Zakaria Mansour CEO"
+            },
+            {
+              "sourceId": "octopus-bsport",
+              "quote": "Zakaria Mansour, Founder & CEO of bsport"
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "period": "Antes de bsport · sin fechas documentadas",
+          "title": "Consultoría y ventas tecnológicas",
+          "description": "La biografía menciona consultoría y progresión de SDR a Head of Sales en Carts Guru.",
+          "evidence": [
+            {
+              "sourceId": "bsport-press",
+              "quote": "Zakaria co-founded bsport in 2019 after building his career across consulting and tech sales, including a rapid progression from SDR to Head of Sales at Carts Guru."
+            }
+          ]
+        },
+        {
+          "period": "2018 / 2019 · fecha por resolver",
+          "title": "Cofundación de bsport",
+          "description": "Las dos páginas corporativas difieren en el año de origen. No se selecciona una fecha única.",
+          "evidence": [
+            {
+              "sourceId": "bsport-press",
+              "quote": "2019 bsport is founded in Paris by Zakaria Mansour and Sofian Medbouhi."
+            },
+            {
+              "sourceId": "bsport-careers",
+              "quote": "2018 A French Success Story Two friends, Zakaria Mansour and Sofian Medbouhi launched bsport to simplify studio owners’ and members’ daily life."
+            }
+          ]
+        },
+        {
+          "period": "En la fuente consultada en 2026",
+          "title": "CEO de bsport",
+          "description": "La compañía y Octopus Ventures le atribuyen el rol de CEO. La fecha es de consulta, no de nombramiento.",
+          "evidence": [
+            {
+              "sourceId": "bsport-press",
+              "quote": "Zakaria Mansour CEO"
+            },
+            {
+              "sourceId": "octopus-bsport",
+              "quote": "Zakaria Mansour, Founder & CEO of bsport"
+            }
+          ]
+        }
+      ],
+      "advantages": [
+        {
+          "title": "Experiencia comercial previa",
+          "description": "La compañía describe una trayectoria en ventas tecnológicas y un puesto de Head of Sales. Es una experiencia observable en la biografía; no demuestra por sí sola éxito comercial en bsport.",
+          "evidence": [
+            {
+              "sourceId": "bsport-press",
+              "quote": "Zakaria co-founded bsport in 2019 after building his career across consulting and tech sales, including a rapid progression from SDR to Head of Sales at Carts Guru."
+            }
+          ]
+        },
+        {
+          "title": "Relación directa con clientes, según su inversor",
+          "description": "Octopus describe una forma de trabajo cercana al cliente. Es una atribución del inversor, no una creencia declarada ni un resultado verificado.",
+          "evidence": [
+            {
+              "sourceId": "octopus-bsport",
+              "quote": "In an age of automation, Zakaria’s approach is refreshingly simple: pick up the phone. Speak to customers. Stay close to the people you serve."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sofian-medbouhi",
+      "name": "Sofian Medbouhi",
+      "evidence": [
+        {
+          "field": "role",
+          "value": "Cofundador y CTO de bsport, según la compañía.",
+          "kind": "reported",
+          "evidence": [
+            {
+              "sourceId": "bsport-press",
+              "quote": "He brought this experience to bsport, where he has served as co-founder and CTO since 2019. Sofian Medbouhi CTO"
+            }
+          ]
+        },
+        {
+          "field": "overview",
+          "value": "La compañía describe una trayectoria en investigación cuantitativa y machine learning en banca, seguida del puesto de CTO en la plataforma de trading algorítmico Codex. La biografía afirma que después se incorporó a bsport como cofundador y CTO; no permite medir calidad técnica, contribución individual ni capacidad de ejecución.",
+          "kind": "reported",
+          "evidence": [
+            {
+              "sourceId": "bsport-press",
+              "quote": "Sofian started his career in quantitative research and machine learning in banking before becoming CTO of algorithmic trading platform Codex."
+            },
+            {
+              "sourceId": "bsport-press",
+              "quote": "He brought this experience to bsport, where he has served as co-founder and CTO since 2019."
+            }
+          ]
+        },
+        {
+          "field": "tags",
+          "value": "Tecnología | Machine learning | Investigación cuantitativa",
+          "kind": "reported",
+          "evidence": [
+            {
+              "sourceId": "bsport-press",
+              "quote": "Sofian started his career in quantitative research and machine learning in banking before becoming CTO of algorithmic trading platform Codex."
+            }
+          ]
+        }
+      ],
+      "research": [
+        "Localizar entrevistas técnicas o charlas originales.",
+        "Contrastar experiencia previa y funciones actuales con fuentes independientes."
+      ],
+      "questions": [
+        "¿Cómo se organiza la responsabilidad entre CTO y VP of Engineering?",
+        "¿Cómo se evalúan fiabilidad, seguridad y rendimiento de las funciones de IA?"
+      ],
+      "gaps": [
+        "No hay declaraciones en primera persona que permitan formular beliefs.",
+        "La trayectoria y el cargo actual solo están descritos por la compañía.",
+        "Faltan fechas de cargos previos y métricas de ejecución técnica."
+      ],
+      "reviewStatus": "pending",
+      "role": "Cofundador y CTO de bsport, según la compañía.",
+      "overview": "La compañía describe una trayectoria en investigación cuantitativa y machine learning en banca, seguida del puesto de CTO en la plataforma de trading algorítmico Codex. La biografía afirma que después se incorporó a bsport como cofundador y CTO; no permite medir calidad técnica, contribución individual ni capacidad de ejecución.",
+      "tags": [
+        "Tecnología",
+        "Machine learning",
+        "Investigación cuantitativa"
+      ],
+      "startupIds": [
+        "bsport"
+      ],
+      "beliefs": [],
+      "closedAnswers": [
+        {
+          "id": "previous-founder",
+          "answer": "Desconocido",
+          "note": "No se documenta haber fundado otra compañía antes de bsport.",
+          "evidence": []
+        },
+        {
+          "id": "relevant-experience",
+          "answer": "Sí",
+          "note": "La biografía corporativa describe experiencia previa relacionada con su función; pendiente de contraste independiente.",
+          "evidence": [
+            {
+              "sourceId": "bsport-press",
+              "quote": "Sofian started his career in quantitative research and machine learning in banking before becoming CTO of algorithmic trading platform Codex."
+            }
+          ]
+        },
+        {
+          "id": "sector-experience",
+          "answer": "Desconocido",
+          "note": "No hay experiencia previa documentada en el sector fitness y bienestar.",
+          "evidence": []
+        },
+        {
+          "id": "scaling",
+          "answer": "Desconocido",
+          "note": "La fuente no documenta su responsabilidad previa en una organización a gran escala.",
+          "evidence": []
+        },
+        {
+          "id": "prior-collaboration",
+          "answer": "Desconocido",
+          "note": "No se documenta colaboración profesional entre cofundadores anterior a bsport.",
+          "evidence": []
+        },
+        {
+          "id": "operating-role",
+          "answer": "Sí",
+          "note": "La sala de prensa le atribuye una función operativa; la vigencia requiere una fecha de corte.",
+          "evidence": [
+            {
+              "sourceId": "bsport-press",
+              "quote": "He brought this experience to bsport, where he has served as co-founder and CTO since 2019. Sofian Medbouhi CTO"
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "period": "Antes de bsport · sin fechas documentadas",
+          "title": "Investigación cuantitativa y machine learning",
+          "description": "La biografía corporativa sitúa su experiencia inicial en banca.",
+          "evidence": [
+            {
+              "sourceId": "bsport-press",
+              "quote": "Sofian started his career in quantitative research and machine learning in banking before becoming CTO of algorithmic trading platform Codex."
+            }
+          ]
+        },
+        {
+          "period": "Antes de bsport · sin fechas documentadas",
+          "title": "CTO en Codex",
+          "description": "La fuente describe responsabilidad tecnológica en una plataforma de trading algorítmico.",
+          "evidence": [
+            {
+              "sourceId": "bsport-press",
+              "quote": "Sofian started his career in quantitative research and machine learning in banking before becoming CTO of algorithmic trading platform Codex."
+            }
+          ]
+        },
+        {
+          "period": "Desde 2019 · según biografía corporativa",
+          "title": "Cofundador y CTO de bsport",
+          "description": "La fuente sitúa el inicio de este rol en 2019; la cronología de origen de la empresa sigue pendiente de resolver.",
+          "evidence": [
+            {
+              "sourceId": "bsport-press",
+              "quote": "He brought this experience to bsport, where he has served as co-founder and CTO since 2019."
+            }
+          ]
+        }
+      ],
+      "advantages": [
+        {
+          "title": "Experiencia en investigación cuantitativa y machine learning",
+          "description": "La biografía describe trabajo previo en estas áreas. Su aplicación concreta a las funciones de IA de bsport no está acreditada.",
+          "evidence": [
+            {
+              "sourceId": "bsport-press",
+              "quote": "Sofian started his career in quantitative research and machine learning in banking before becoming CTO of algorithmic trading platform Codex."
+            }
+          ]
+        },
+        {
+          "title": "Responsabilidad tecnológica previa",
+          "description": "La fuente le atribuye un puesto de CTO en Codex anterior a bsport. Faltan alcance, fechas y resultados para evaluar esa experiencia.",
+          "evidence": [
+            {
+              "sourceId": "bsport-press",
+              "quote": "Sofian started his career in quantitative research and machine learning in banking before becoming CTO of algorithmic trading platform Codex."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "marc-capelo",
+      "name": "Marc Capelo",
+      "evidence": [
+        {
+          "field": "role",
+          "value": "Cofundador y CPO de bsport; la compañía sitúa su incorporación en 2022.",
+          "kind": "reported",
+          "evidence": [
+            {
+              "sourceId": "bsport-press",
+              "quote": "He first backed bsport as an investor before coming on board as co-founder and CPO in 2022. Marc Capelo CPO"
+            }
+          ]
+        },
+        {
+          "field": "overview",
+          "value": "La biografía publicada por bsport menciona experiencia en sistemas a gran escala en Criteo y Amazon, una inversión inicial en bsport y posterior incorporación como cofundador y CPO en 2022. No se documentan responsabilidades previas exactas ni resultados atribuibles a su gestión de producto.",
+          "kind": "reported",
+          "evidence": [
+            {
+              "sourceId": "bsport-press",
+              "quote": "Marc spent his early career in Silicon Valley, working on large-scale systems at Criteo and Amazon."
+            },
+            {
+              "sourceId": "bsport-press",
+              "quote": "He first backed bsport as an investor before coming on board as co-founder and CPO in 2022."
+            }
+          ]
+        },
+        {
+          "field": "tags",
+          "value": "Producto | Sistemas a gran escala",
+          "kind": "inference",
+          "evidence": [
+            {
+              "sourceId": "bsport-press",
+              "quote": "Marc spent his early career in Silicon Valley, working on large-scale systems at Criteo and Amazon."
+            },
+            {
+              "sourceId": "bsport-press",
+              "quote": "He first backed bsport as an investor before coming on board as co-founder and CPO in 2022."
+            }
+          ]
+        }
+      ],
+      "research": [
+        "Buscar entrevistas originales sobre estrategia de producto.",
+        "Contrastar cargos previos y evolución de responsabilidades en bsport."
+      ],
+      "questions": [
+        "¿Qué responsabilidades y decisiones de producto asume actualmente?",
+        "¿Qué cambió al pasar de inversor a cofundador y ejecutivo?"
+      ],
+      "gaps": [
+        "No hay declaraciones en primera persona para establecer beliefs.",
+        "La trayectoria y la incorporación se sostienen en una sola fuente corporativa sin fecha de publicación.",
+        "No se documentan métricas de producto ni su participación accionarial."
+      ],
+      "reviewStatus": "pending",
+      "role": "Cofundador y CPO de bsport; la compañía sitúa su incorporación en 2022.",
+      "overview": "La biografía publicada por bsport menciona experiencia en sistemas a gran escala en Criteo y Amazon, una inversión inicial en bsport y posterior incorporación como cofundador y CPO en 2022. No se documentan responsabilidades previas exactas ni resultados atribuibles a su gestión de producto.",
+      "tags": [
+        "Producto",
+        "Sistemas a gran escala"
+      ],
+      "startupIds": [
+        "bsport"
+      ],
+      "beliefs": [],
+      "closedAnswers": [
+        {
+          "id": "previous-founder",
+          "answer": "Desconocido",
+          "note": "No se documenta haber fundado otra compañía antes de bsport.",
+          "evidence": []
+        },
+        {
+          "id": "relevant-experience",
+          "answer": "Sí",
+          "note": "La biografía corporativa describe experiencia previa relacionada con su función; pendiente de contraste independiente.",
+          "evidence": [
+            {
+              "sourceId": "bsport-press",
+              "quote": "Marc spent his early career in Silicon Valley, working on large-scale systems at Criteo and Amazon."
+            }
+          ]
+        },
+        {
+          "id": "sector-experience",
+          "answer": "Desconocido",
+          "note": "No hay experiencia previa documentada en el sector fitness y bienestar.",
+          "evidence": []
+        },
+        {
+          "id": "scaling",
+          "answer": "Sí",
+          "note": "La fuente menciona trabajo en sistemas a gran escala en Criteo y Amazon; no acredita responsabilidad individual en su crecimiento.",
+          "evidence": [
+            {
+              "sourceId": "bsport-press",
+              "quote": "Marc spent his early career in Silicon Valley, working on large-scale systems at Criteo and Amazon."
+            }
+          ]
+        },
+        {
+          "id": "prior-collaboration",
+          "answer": "Desconocido",
+          "note": "No se documenta colaboración profesional entre cofundadores anterior a bsport.",
+          "evidence": []
+        },
+        {
+          "id": "operating-role",
+          "answer": "Sí",
+          "note": "La sala de prensa le atribuye una función operativa; la vigencia requiere una fecha de corte.",
+          "evidence": [
+            {
+              "sourceId": "bsport-press",
+              "quote": "He first backed bsport as an investor before coming on board as co-founder and CPO in 2022. Marc Capelo CPO"
+            }
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "period": "Antes de bsport · sin fechas documentadas",
+          "title": "Sistemas a gran escala",
+          "description": "La biografía menciona trabajo en Criteo y Amazon, sin detallar fechas ni responsabilidades exactas.",
+          "evidence": [
+            {
+              "sourceId": "bsport-press",
+              "quote": "Marc spent his early career in Silicon Valley, working on large-scale systems at Criteo and Amazon."
+            }
+          ]
+        },
+        {
+          "period": "Antes de 2022 · sin fecha exacta",
+          "title": "Inversor en bsport",
+          "description": "La fuente describe una inversión anterior a su incorporación operativa; no documenta fecha ni importe.",
+          "evidence": [
+            {
+              "sourceId": "bsport-press",
+              "quote": "He first backed bsport as an investor before coming on board as co-founder and CPO in 2022."
+            }
+          ]
+        },
+        {
+          "period": "2022 · según biografía corporativa",
+          "title": "Incorporación como cofundador y CPO",
+          "description": "La compañía fecha en 2022 su incorporación como cofundador y CPO.",
+          "evidence": [
+            {
+              "sourceId": "bsport-press",
+              "quote": "He first backed bsport as an investor before coming on board as co-founder and CPO in 2022."
+            }
+          ]
+        }
+      ],
+      "advantages": [
+        {
+          "title": "Exposición a sistemas a gran escala",
+          "description": "La compañía describe trabajo en Criteo y Amazon. No se extrapola de esa experiencia una contribución específica al crecimiento de bsport.",
+          "evidence": [
+            {
+              "sourceId": "bsport-press",
+              "quote": "Marc spent his early career in Silicon Valley, working on large-scale systems at Criteo and Amazon."
+            }
+          ]
+        },
+        {
+          "title": "Perspectiva de inversor y responsable de producto",
+          "description": "La fuente describe el paso de inversor a cofundador y CPO. Es una secuencia de funciones documentada, sin medir su impacto.",
+          "evidence": [
+            {
+              "sourceId": "bsport-press",
+              "quote": "He first backed bsport as an investor before coming on board as co-founder and CPO in 2022."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "investors": [
+    {
+      "id": "octopus-ventures",
+      "name": "Octopus Ventures",
+      "evidence": [
+        {
+          "field": "type",
+          "value": "Inversor de capital riesgo",
+          "kind": "reported",
+          "evidence": [
+            {
+              "sourceId": "bsport-series-b",
+              "quote": "Octopus Ventures, einer der größten Risikokapitalfonds in Großbritannien und Europa"
+            }
+          ]
+        },
+        {
+          "field": "description",
+          "value": "Participó en la financiación Series B de bsport. En su artículo sobre esta inversión destaca el conocimiento del cliente y la intención de rediseñar herramientas para operadores de estudios; describe su primera inversión en 2024. El texto corresponde a un caso concreto y no demuestra por sí solo la tesis general del fondo.",
+          "kind": "reported",
+          "evidence": [
+            {
+              "sourceId": "octopus-bsport",
+              "quote": "We invested in bsport because Zakaria saw what others missed: the tools shaping the wellness industry weren’t built for the people who relied on them most."
+            },
+            {
+              "sourceId": "octopus-bsport",
+              "quote": "Initial investment stage Series B First invested 2024"
+            }
+          ]
+        }
+      ],
+      "research": [
+        "Consultar la tesis y el portfolio vigentes en la web del inversor.",
+        "Contrastar su apoyo con founders de otras participadas y documentar resultados."
+      ],
+      "questions": [
+        "¿Qué métricas y riesgos determinan una inversión comparable a bsport?",
+        "¿Qué apoyo concreto ofrece en expansión internacional y contratación?",
+        "¿Cuál es su mandato actual por sector, etapa y geografía?"
+      ],
+      "gaps": [
+        "Se documenta una inversión en Series B, no un rango general de etapas. No se completa stages con un único caso.",
+        "No se conocen ticket, reservas para follow-on, geografía de inversión ni criterios de exclusión.",
+        "La fuente es parte interesada y no acredita por sí misma las cualidades del founder que describe.",
+        "Sin documentar: geography",
+        "Sin documentar: sectors",
+        "Sin documentar: stages"
+      ],
+      "reviewStatus": "pending",
+      "type": "Inversor de capital riesgo",
+      "description": "Participó en la financiación Series B de bsport. En su artículo sobre esta inversión destaca el conocimiento del cliente y la intención de rediseñar herramientas para operadores de estudios; describe su primera inversión en 2024. El texto corresponde a un caso concreto y no demuestra por sí solo la tesis general del fondo.",
+      "geography": "No documentado",
+      "sectors": [],
+      "stages": []
+    },
+    {
+      "id": "base10-partners",
+      "name": "Base10 Partners",
+      "evidence": [
+        {
+          "field": "type",
+          "value": "Inversor participante en la Series B de bsport",
+          "kind": "reported",
+          "evidence": [
+            {
+              "sourceId": "bsport-series-b",
+              "quote": "Die Finanzierung wurde von renommierten internationalen Investoren wie Base10 Partners (USA) und Octopus Ventures (Großbritannien) sowie der Stanford University unterstützt."
+            }
+          ]
+        },
+        {
+          "field": "description",
+          "value": "La sala de prensa de bsport identifica a Base10 Partners y Octopus Ventures como líderes de su Series B de 30 millones de euros. El anuncio de la compañía presenta a Base10 como un inversor interesado en automatizar sectores económicos. Falta contrastar esa descripción con el propio fondo antes de usarla como tesis general.",
+          "kind": "reported",
+          "evidence": [
+            {
+              "sourceId": "bsport-press",
+              "quote": "2024 bsport raises a €30M Series B led by Base10 Partners and Octopus Ventures."
+            },
+            {
+              "sourceId": "bsport-series-b",
+              "quote": "Base10 Partners mit Sitz in San Francisco ist bekannt für seinen innovativen Ansatz bei der Automatisierung wichtiger Wirtschaftsbereiche."
+            }
+          ]
+        }
+      ],
+      "research": [
+        "Localizar el anuncio original y la tesis publicada por Base10 Partners.",
+        "Contrastar el rol en la ronda y estudiar inversiones comparables."
+      ],
+      "questions": [
+        "¿Por qué bsport encaja en su tesis de automatización?",
+        "¿Qué métricas de producto, pagos y retención considera decisivas?",
+        "¿Cuál fue su papel y compromiso económico en la ronda?"
+      ],
+      "gaps": [
+        "No se ha recogido ninguna fuente directa de Base10 Partners.",
+        "No se conocen ticket, etapas objetivo, sectores o geografías del mandato actual.",
+        "Su participación y posicionamiento proceden del relato de bsport, no de documentación del inversor.",
+        "Sin documentar: geography",
+        "Sin documentar: sectors",
+        "Sin documentar: stages"
+      ],
+      "reviewStatus": "pending",
+      "type": "Inversor participante en la Series B de bsport",
+      "description": "La sala de prensa de bsport identifica a Base10 Partners y Octopus Ventures como líderes de su Series B de 30 millones de euros. El anuncio de la compañía presenta a Base10 como un inversor interesado en automatizar sectores económicos. Falta contrastar esa descripción con el propio fondo antes de usarla como tesis general.",
+      "geography": "No documentado",
+      "sectors": [],
+      "stages": []
+    }
+  ],
+  "content": [
+    {
+      "id": "source-30d523c90c88d9d0",
+      "title": "bsport Press Room",
+      "summary": "La sala de prensa describe el producto, presenta tres cofundadores y comunica 3.500+ estudios y presencia en 40+ países. Incluye hitos de financiación, expansión e IA, pero mezcla cronologías: la noticia de Series B aparece bajo diciembre de 2025 mientras la cronología la sitúa en 2024. Sus cifras son autorreportadas y no llevan una fecha de corte comparable. La fundación en 2019 difiere de la cronología de empleo.",
+      "date": "",
+      "format": "Documento",
+      "source": "bsport",
+      "url": "https://pro.bsport.io/press-room",
+      "startupIds": [
+        "bsport"
+      ],
+      "founderIds": [
+        "zakaria-mansour",
+        "sofian-medbouhi",
+        "marc-capelo"
+      ],
+      "investorIds": [
+        "octopus-ventures",
+        "base10-partners"
+      ],
+      "tags": [
+        "Producto",
+        "Founders",
+        "Expansión",
+        "Contradicciones"
+      ],
+      "body": "bsport is a boutique fitness and wellness management platform trusted by 3,500+ studios across 40+ countries.\n\n2019 bsport is founded in Paris by Zakaria Mansour and Sofian Medbouhi. 2022 Marc Capelo joins as co-founder.\n\n2024 bsport raises a €30M Series B led by Base10 Partners and Octopus Ventures.\n\nDecember 2025 bsport secures €30million Series B to fuel global expansion\n\n250+ team members across Barcelona, Paris, Berlin and London",
+      "evidence": [
+        {
+          "sourceId": "bsport-press",
+          "quote": "bsport is a boutique fitness and wellness management platform trusted by 3,500+ studios across 40+ countries."
+        },
+        {
+          "sourceId": "bsport-press",
+          "quote": "2019 bsport is founded in Paris by Zakaria Mansour and Sofian Medbouhi. 2022 Marc Capelo joins as co-founder."
+        },
+        {
+          "sourceId": "bsport-press",
+          "quote": "2024 bsport raises a €30M Series B led by Base10 Partners and Octopus Ventures."
+        },
+        {
+          "sourceId": "bsport-press",
+          "quote": "December 2025 bsport secures €30million Series B to fuel global expansion"
+        },
+        {
+          "sourceId": "bsport-press",
+          "quote": "250+ team members across Barcelona, Paris, Berlin and London"
+        },
+        {
+          "sourceId": "bsport-press",
+          "quote": "Xiaoyun leads Marketing at bsport, bringing 12+ years of growth and go-to-market experience from fast-scaling tech companies, including one that reached a $360M exit. Xiaoyun Tu CMO"
+        },
+        {
+          "sourceId": "bsport-press",
+          "quote": "Angela leads Design at bsport after 20+ years building UX teams at companies including Amazon."
+        },
+        {
+          "sourceId": "bsport-press",
+          "quote": "Arthur joined bsport at an early stage as CEO assistant, working directly alongside Zakaria. Since then, he's helped build the Sales team from 1 to 65 people across 6 markets, and now heads up bsport’s sales operations."
+        },
+        {
+          "sourceId": "bsport-press",
+          "quote": "Kevin leads Customer & Growth at bsport, running a team of 50+ people dedicated to supporting studios worldwide."
+        },
+        {
+          "sourceId": "bsport-press",
+          "quote": "Miquel leads Engineering at bsport, with nearly twenty years in software behind him and engineering leadership at Factorial most recently."
+        },
+        {
+          "sourceId": "bsport-press",
+          "quote": "With more than 10 years of experience turning data into insights and action, Adrien leads the Data team, building the foundations and capabilities to make data a central pillar of our platform, strategic decision-making, and the success of our partners."
+        },
+        {
+          "sourceId": "bsport-press",
+          "quote": "As Head of Finance at bsport, he combines institutional finance rigor with hands-on domain expertise from owning a Hyrox gym."
+        },
+        {
+          "sourceId": "bsport-press",
+          "quote": "Claire leads People at bsport, with a focus on building People & TA functions across Europe."
+        }
+      ],
+      "retrievedAt": "2026-11-01T11:12:39.254Z",
+      "sha256": "fe4dccbfd01dfb2f78d6c1889167b67b4a3e3b36d397db63a9a8a1c3e1b8054d",
+      "summaryKind": "llm",
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "source-9fbdf14e0a02c978",
+      "title": "Start your career at bsport - bsport",
+      "summary": "La web de empleo presenta Barcelona y París como sedes, describe la plataforma y ofrece una cronología corporativa. Sitúa el origen en 2018, la Series A en 2022 y un equipo global de 200 personas en 2026. Esas referencias difieren de la sala de prensa. Los valores de la organización no se atribuyen automáticamente a las creencias individuales de los founders.",
+      "date": "",
+      "format": "Documento",
+      "source": "bsport",
+      "url": "https://careers.bsport.io/",
+      "startupIds": [
+        "bsport"
+      ],
+      "founderIds": [
+        "zakaria-mansour",
+        "sofian-medbouhi"
+      ],
+      "investorIds": [],
+      "tags": [
+        "Trayectoria",
+        "Contratación",
+        "Sedes",
+        "Contradicciones"
+      ],
+      "body": "Headquartered in Barcelona and Paris , with newly opened offices in Berlin and London\n\n2018 A French Success Story Two friends, Zakaria Mansour and Sofian Medbouhi launched bsport to simplify studio owners’ and members’ daily life.\n\n2022 Powering Up with Series A Reaching 1,000 partners, and doubling our team strength.\n\n2026 A Global Team of 200 We reached 200 team members across the globe.",
+      "evidence": [
+        {
+          "sourceId": "bsport-careers",
+          "quote": "Headquartered in Barcelona and Paris , with newly opened offices in Berlin and London"
+        },
+        {
+          "sourceId": "bsport-careers",
+          "quote": "2018 A French Success Story Two friends, Zakaria Mansour and Sofian Medbouhi launched bsport to simplify studio owners’ and members’ daily life."
+        },
+        {
+          "sourceId": "bsport-careers",
+          "quote": "2022 Powering Up with Series A Reaching 1,000 partners, and doubling our team strength."
+        },
+        {
+          "sourceId": "bsport-careers",
+          "quote": "2026 A Global Team of 200 We reached 200 team members across the globe."
+        }
+      ],
+      "retrievedAt": "2026-11-01T11:12:39.427Z",
+      "sha256": "9fcff9080ce15b9bcdb0ada0f1945841185ad09b03885b0b901918e124095b5d",
+      "summaryKind": "llm",
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "source-d4b1995f10da8c45",
+      "title": "The Platform Redefining Fitness Studio Operations | Octopus Ventures",
+      "summary": "Octopus Ventures explica su inversión en bsport a través del relato de Zakaria Mansour: conocimiento de los clientes, construcción del producto y relación con el inversor. Declara Series B como etapa de entrada y 2024 como año de su primera inversión. Es una fuente directa del inversor, pero interesada; la narración no sustituye a una transcripción del founder ni permite atribuirle beliefs como declaraciones propias.",
+      "date": "",
+      "format": "Documento",
+      "source": "Octopus Ventures",
+      "url": "https://octopusventures.com/founder-stories/the-platform-redefining-fitness-studio-operations/",
+      "startupIds": [
+        "bsport"
+      ],
+      "founderIds": [
+        "zakaria-mansour"
+      ],
+      "investorIds": [
+        "octopus-ventures"
+      ],
+      "tags": [
+        "Inversión",
+        "Founder",
+        "Relación con clientes"
+      ],
+      "body": "Zakaria Mansour, Founder & CEO of bsport\n\nIn an age of automation, Zakaria’s approach is refreshingly simple: pick up the phone. Speak to customers. Stay close to the people you serve.\n\nWe invested in bsport because Zakaria saw what others missed: the tools shaping the wellness industry weren’t built for the people who relied on them most.\n\nInitial investment stage Series B First invested 2024",
+      "evidence": [
+        {
+          "sourceId": "octopus-bsport",
+          "quote": "Zakaria Mansour, Founder & CEO of bsport"
+        },
+        {
+          "sourceId": "octopus-bsport",
+          "quote": "In an age of automation, Zakaria’s approach is refreshingly simple: pick up the phone. Speak to customers. Stay close to the people you serve."
+        },
+        {
+          "sourceId": "octopus-bsport",
+          "quote": "We invested in bsport because Zakaria saw what others missed: the tools shaping the wellness industry weren’t built for the people who relied on them most."
+        },
+        {
+          "sourceId": "octopus-bsport",
+          "quote": "Initial investment stage Series B First invested 2024"
+        }
+      ],
+      "retrievedAt": "2026-11-01T11:12:39.878Z",
+      "sha256": "4a5c4102e9e97db0d3e1785d8751568ce16d5db790efaae8e8dee867a2522997",
+      "summaryKind": "llm",
+      "reviewStatus": "pending"
+    },
+    {
+      "id": "source-f352130b822afbc1",
+      "title": "bsport in der Serie B 30 Millionen Euro bsport , um mit KI innovativ zu sein",
+      "summary": "El artículo alemán de bsport, fechado el 12 de diciembre de 2024, anuncia una Series B de 30 millones de euros con Base10 Partners, Octopus Ventures y Stanford University. Describe planes de expansión en Europa, Norteamérica y APAC, inversión en IA y aumento de plantilla. Son planes anunciados en 2024, no pruebas de ejecución posterior; el artículo no acredita el día legal de cierre de la ronda.",
+      "date": "2024-12-12",
+      "format": "Anuncio de financiación",
+      "source": "bsport",
+      "url": "https://pro.bsport.io/de/blog/30-mio-euro-fuer-die-zukunft-mit-ki-gestuetzten-innovationen-wellness-studios-transformieren",
+      "startupIds": [
+        "bsport"
+      ],
+      "founderIds": [],
+      "investorIds": [
+        "octopus-ventures",
+        "base10-partners"
+      ],
+      "tags": [
+        "Financiación",
+        "Series B",
+        "IA",
+        "Expansión"
+      ],
+      "body": "12. Dezember 2024 Wachstum\n\nWir haben gerade eine Serie-B-Finanzierungsrunde in Höhe von 30 Millionen Euro abgeschlossen!\n\nDie Finanzierung wurde von renommierten internationalen Investoren wie Base10 Partners (USA) und Octopus Ventures (Großbritannien) sowie der Stanford University unterstützt.\n\nDank dieser Finanzierungsrunde können wir unsere Expansion nicht nur in Europa, sondern auch in Nordamerika und im asiatisch-pazifischen Raum (APAC) vorantreiben.",
+      "evidence": [
+        {
+          "sourceId": "bsport-series-b",
+          "quote": "12. Dezember 2024 Wachstum"
+        },
+        {
+          "sourceId": "bsport-series-b",
+          "quote": "Wir haben gerade eine Serie-B-Finanzierungsrunde in Höhe von 30 Millionen Euro abgeschlossen!"
+        },
+        {
+          "sourceId": "bsport-series-b",
+          "quote": "Die Finanzierung wurde von renommierten internationalen Investoren wie Base10 Partners (USA) und Octopus Ventures (Großbritannien) sowie der Stanford University unterstützt."
+        },
+        {
+          "sourceId": "bsport-series-b",
+          "quote": "Dank dieser Finanzierungsrunde können wir unsere Expansion nicht nur in Europa, sondern auch in Nordamerika und im asiatisch-pazifischen Raum (APAC) vorantreiben."
+        }
+      ],
+      "retrievedAt": "2026-11-01T11:12:40.138Z",
+      "sha256": "6e21f7b0764f7d10949e2f468f618649864a748996cc166ccbf1b228f4bb4a30",
+      "summaryKind": "llm",
+      "reviewStatus": "pending",
+      "dateEvidence": {
+        "sourceId": "bsport-series-b",
+        "quote": "12. Dezember 2024 Wachstum",
+        "kind": "publication-date-normalized-from-source"
+      }
+    }
+  ],
+  "signals": [
+    {
+      "id": "bsport-series-b-anuncio-2024",
+      "startupId": "bsport",
+      "sourceId": "bsport-series-b",
+      "title": "Bsport anuncia una Series B de 30 millones de euros",
+      "date": "2024-12-12",
+      "type": "Financiación",
+      "summary": "En un artículo fechado el 12 de diciembre de 2024, bsport anuncia una ronda Series B de 30 millones de euros con Base10 Partners, Octopus Ventures y Stanford University. La fecha corresponde al anuncio del artículo, no a un cierre legal comprobado. Es una señal histórica, no una novedad de 2026.",
+      "why": "Interpretación: la financiación abre preguntas sobre la ejecución de la expansión y la eficiencia del capital desde el anuncio. El importe no demuestra por sí solo tracción, rentabilidad ni menor riesgo.",
+      "next": "Contrastar el anuncio original de cada inversor, resolver la fecha divergente en la sala de prensa y solicitar métricas de crecimiento, retención y uso del capital posteriores a la ronda.",
+      "evidence": [
+        {
+          "sourceId": "bsport-series-b",
+          "quote": "12. Dezember 2024 Wachstum"
+        },
+        {
+          "sourceId": "bsport-series-b",
+          "quote": "Wir haben gerade eine Serie-B-Finanzierungsrunde in Höhe von 30 Millionen Euro abgeschlossen!"
+        },
+        {
+          "sourceId": "bsport-series-b",
+          "quote": "Die Finanzierung wurde von renommierten internationalen Investoren wie Base10 Partners (USA) und Octopus Ventures (Großbritannien) sowie der Stanford University unterstützt."
+        }
+      ],
+      "contentId": "source-f352130b822afbc1",
+      "status": "Extraída de fuente · pendiente de revisión"
+    }
+  ],
+  "metadata": {
+    "mode": "research",
+    "generatedAt": "2026-11-01T11:21:14.851Z",
+    "collectedAt": "2026-11-01T11:12:38.859Z",
+    "sourceCount": 4,
+    "failedSourceCount": 0,
+    "reviewStatus": "pending",
+    "analysisMethod": "assistant-in-session",
+    "analysisInput": "bsport-live-20261101/bundle.json",
+    "analysisVersion": "bsport-20261101",
+    "notes": [
+      "Análisis realizado sobre el corpus descargado; no se ejecutó una llamada externa al proveedor LLM.",
+      "Las afirmaciones siguen pendientes de revisión independiente.",
+      "La señal de financiación corresponde a un anuncio histórico de 2024."
+    ]
+  }
+}

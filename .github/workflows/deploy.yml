@@ -19,23 +19,24 @@ permissions:
 jobs:
   validate:
     runs-on: ubuntu-latest
-    outputs:
-      ready: ${{ steps.check.outputs.ready }}
     steps:
       - uses: actions/checkout@v6
       - name: Validate static site
-        id: check
         shell: bash
         run: |
-          if [ ! -s site/index.html ]; then
-            echo "ready=false" >> "$GITHUB_OUTPUT"
-            echo "::notice::Original site has not been imported; deployment skipped."
-          else
-            echo "ready=true" >> "$GITHUB_OUTPUT"
-          fi
+          set -euo pipefail
+          for file in index.html styles.css app.js data.js intelligence.js data/research.json data/demo.json data/bsport.json data/inari.json data/startups.csv; do
+            test -s "site/$file"
+          done
+          for file in site/*.js; do
+            node --input-type=module --check < "$file"
+          done
+          for file in site/data/*.json; do
+            python3 -m json.tool "$file" > /dev/null
+          done
 
   deploy:
-    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main' && needs.validate.outputs.ready == 'true'
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
     needs: validate
     runs-on: ubuntu-latest
     permissions:
